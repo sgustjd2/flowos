@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="docs/assets/icon.png" alt="" width="64" valign="middle" /> Nick
+  <img src="docs/assets/icon.png" alt="" width="64" valign="middle" /> TIMI
 </h1>
 
 <p align="center">
@@ -17,20 +17,20 @@
 </h3>
 
 <p align="center">
-  <img src="docs/assets/canvas.png" alt="Nick의 에이전트 팀 화면. 시작 단계에서 AI 직원들로 이어지는 흐름과 실시간 작업 모니터가 보입니다." width="100%" />
+  <img src="docs/assets/canvas.png" alt="TIMI의 에이전트 팀 화면. 시작 단계에서 AI 직원들로 이어지는 흐름과 실시간 작업 모니터가 보입니다." width="100%" />
 </p>
 
 ## 내려받기
 
 | 내 컴퓨터 | 파일 |
 |---|---|
-| Mac (Apple 칩, M1 이후) | [Nick-mac-arm64.dmg](https://github.com/sgustjd2/flowos/releases/latest/download/Nick-mac-arm64.dmg) |
-| Mac (Intel) | [Nick-mac-x64.dmg](https://github.com/sgustjd2/flowos/releases/latest/download/Nick-mac-x64.dmg) |
-| Windows 64비트 (베타) | [Nick-win-x64.exe](https://github.com/sgustjd2/flowos/releases/latest/download/Nick-win-x64.exe) |
+| Mac (Apple 칩, M1 이후) | [TIMI-mac-arm64.dmg](https://github.com/sgustjd2/flowos/releases/latest/download/TIMI-mac-arm64.dmg) |
+| Mac (Intel) | [TIMI-mac-x64.dmg](https://github.com/sgustjd2/flowos/releases/latest/download/TIMI-mac-x64.dmg) |
+| Windows 64비트 (베타) | [TIMI-win-x64.exe](https://github.com/sgustjd2/flowos/releases/latest/download/TIMI-win-x64.exe) |
 
 아직 정식 코드 서명이 없어 처음 실행할 때 운영체제가 경고합니다. **이 저장소에서 받은 파일인지 확인한 뒤** 진행해 주세요. 각 릴리스의 `SHA256SUMS.txt`로 파일을 확인할 수 있습니다.
 
-- **Mac:** 앱을 `응용 프로그램`으로 옮겨 한 번 열고, `시스템 설정 → 개인정보 보호 및 보안`에서 `그래도 열기`를 누릅니다. "손상되었다"고 나오면 터미널에서 `xattr -cr /Applications/Nick.app`을 실행합니다.
+- **Mac:** 앱을 `응용 프로그램`으로 옮겨 한 번 열고, `시스템 설정 → 개인정보 보호 및 보안`에서 `그래도 열기`를 누릅니다. "손상되었다"고 나오면 터미널에서 `xattr -cr /Applications/TIMI.app`을 실행합니다.
 - **Windows:** SmartScreen 창에서 `추가 정보 → 실행`을 누릅니다.
 
 ## 기능
@@ -52,7 +52,7 @@
 
 ## 아직 안 되는 것
 
-베타 테스트 버전입니다. 결제와 유료 요금제, Nick 크레딧으로 실행하기, 다른 컴퓨터에서 원격 실행, PDF 지식 읽기는 지원하지 않습니다. Windows는 빌드 서버에서 앱 실행까지만 확인했고, 설치 파일 설치와 실제 사용은 확인 중입니다. MCP 서버는 목록 저장만 됩니다.
+베타 테스트 버전입니다. 결제와 유료 요금제, TIMI 크레딧으로 실행하기, 다른 컴퓨터에서 원격 실행, PDF 지식 읽기는 지원하지 않습니다. Windows는 빌드 서버에서 앱 실행까지만 확인했고, 설치 파일 설치와 실제 사용은 확인 중입니다. MCP 서버는 목록 저장만 됩니다.
 
 **과금 주의:** `실제 AI`의 이미지·영상 단계는 `gemini-api`가 설치돼 있으면 확인 없이 사용하므로 요금이 생길 수 있습니다.
 
