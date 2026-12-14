@@ -4,8 +4,8 @@
 
   if (/Windows/i.test(platform)) {
     const button = document.getElementById('primary-download');
-    button.href = '#download';
-    document.getElementById('primary-label').textContent = 'Windows용은 준비 중';
+    button.href = 'https://github.com/sgustjd2/flowos/releases/latest/download/Nick-win-x64.exe';
+    document.getElementById('primary-label').textContent = 'Windows용 다운로드 (베타)';
     document.getElementById('chip-hint').hidden = true;
   }
 
