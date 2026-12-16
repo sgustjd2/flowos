@@ -1,16 +1,16 @@
 /* 토큰: .stitch/DESIGN.md */
 :root {
   color-scheme: light;
-  --bg-canvas: #F8FAFC;
+  --bg-canvas: #F7F7F5;
   --bg-surface: #FFFFFF;
-  --bg-subtle: #F1F5F9;
-  --border-subtle: #E2E8F0;
-  --border-strong: #CBD5E1;
-  --text-primary: #0F172A;
-  --text-secondary: #475569;
-  --accent-primary: #4F46E5;
-  --accent-hover: #4338CA;
-  --accent-soft: #EEF2FF;
+  --bg-subtle: #EFEFEC;
+  --border-subtle: #E4E4E0;
+  --border-strong: #CDCDC7;
+  --text-primary: #111113;
+  --text-secondary: #5F5F65;
+  --accent-primary: #2B5CFF;
+  --accent-hover: #1F47D6;
+  --accent-soft: #ECF0FF;
   --font-ui: 'Pretendard Variable', Pretendard, -apple-system, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
   --radius: 10px;
@@ -160,7 +160,7 @@ h1 {
   border-radius: 12px;
 }
 .product { padding-bottom: var(--section-space); }
-.product .shot { box-shadow: 0 16px 40px -24px rgb(15 23 42 / 0.28); }
+.product .shot { box-shadow: 0 16px 40px -24px rgb(17 17 19 / 0.28); }
 figcaption { margin-top: 14px; color: var(--text-secondary); font-size: 0.875rem; text-align: center; }
 /* 섹션 */
 .band {

@@ -3,9 +3,9 @@
 </h1>
 
 <p align="center">
-  <a href="https://github.com/sgustjd2/flowos/releases"><img src="https://img.shields.io/github/v/release/sgustjd2/flowos?style=flat&label=release&color=4F46E5" alt="최신 릴리스" /></a>
-  <a href="https://github.com/sgustjd2/flowos/releases"><img src="https://img.shields.io/github/downloads/sgustjd2/flowos/total?style=flat&label=downloads&color=4F46E5" alt="누적 다운로드" /></a>
-  <img src="https://img.shields.io/badge/macOS%20%7C%20Windows-4F46E5?style=flat" alt="지원 운영체제: macOS, Windows" />
+  <a href="https://github.com/sgustjd2/flowos/releases"><img src="https://img.shields.io/github/v/release/sgustjd2/flowos?style=flat&label=release&color=2B5CFF" alt="최신 릴리스" /></a>
+  <a href="https://github.com/sgustjd2/flowos/releases"><img src="https://img.shields.io/github/downloads/sgustjd2/flowos/total?style=flat&label=downloads&color=2B5CFF" alt="누적 다운로드" /></a>
+  <img src="https://img.shields.io/badge/macOS%20%7C%20Windows-2B5CFF?style=flat" alt="지원 운영체제: macOS, Windows" />
 </p>
 
 <h2 align="center">AI 직원 팀에게 맡기고, 마지막 확인은 내가.</h2>
@@ -33,14 +33,29 @@
 - **Mac:** 앱을 `응용 프로그램`으로 옮겨 한 번 열고, `시스템 설정 → 개인정보 보호 및 보안`에서 `그래도 열기`를 누릅니다. "손상되었다"고 나오면 터미널에서 `xattr -cr /Applications/TIMI.app`을 실행합니다.
 - **Windows:** SmartScreen 창에서 `추가 정보 → 실행`을 누릅니다.
 
+## 최근 변경
+
+<!-- RECENT:START -->
+**0.1.0-beta.18**
+
+- 화면 색을 새 테마(차분한 회색과 코발트 블루)로 교체
+- `내 팀` 메뉴 이름을 `내 티미 패밀리`로 바꾸고, 팀 목록을 직원 마스코트·단계 구성이 보이는 카드와 `새 팀` 카드로 표시
+- 가져온 팀을 카드에 `가져온 팀`으로 표시하고, `믿을 수 있는 팀으로 표시`를 누르면 그 팀에 따로 묻던 승인 확인을 풂
+- 네이버 블로그에는 제목·목록·링크 같은 서식을 살려 본문을 붙여 넣음(글쓰기 화면·반영 여부를 확인하고, 금고에 저장한 값은 넣지 않음)
+- 업데이트 뒤 키체인 허용 창이 뜰 때 먼저 안내 창을 보여 줌
+<!-- RECENT:END -->
+
+전체 내용은 [CHANGELOG](CHANGELOG.md)와 [Releases](https://github.com/sgustjd2/flowos/releases)에서 볼 수 있습니다.
+
 ## 기능
 
-- **바로 쓰는 직무 팀** — 블로그, 상세페이지, 영업 메일, 유튜브 대본, 분석 보고, 할 일 정리, 고객 문의, 스레드 팀이 처음부터 들어 있습니다.
-- **순서대로, 또는 동시에** — AI 직원을 이어 팀을 만들고, 중요한 단계는 사람이 승인해야 넘어갑니다.
-- **루틴** — 앱이 켜져 있는 동안 정한 시각에 실행합니다.
-- **내장 AI 브라우저** — 캡차, 본인 인증, 결제, 게시·발행 화면에서는 멈추고 사람에게 넘깁니다.
-- **암호화 금고** — 비밀번호 같은 값은 암호화해 이 컴퓨터에 보관하고, AI에게는 이름표만 전달합니다.
-- **직무별 스킬** — 마케팅·영업·고객지원·기획·디자인·프로젝트·재무 스킬 23개를 AI 직원에게 장착합니다. ([agency-agents-ko](https://github.com/jnMetaCode/agency-agents-ko), MIT를 바탕으로 정리)
+- **내 티미 패밀리** — 블로그, 상세페이지, 영업 메일, 유튜브 대본, 분석 보고, 할 일 정리, 고객 문의, 스레드 팀이 처음부터 들어 있습니다. 직원과 단계 구성이 보이는 카드에서 골라 실행합니다.
+- **팀 만들기** — AI 직원을 순서대로 또는 동시에 잇고, 목표를 말해 초안을 받을 수도 있습니다. 중요한 단계는 사람이 승인해야 넘어갑니다.
+- **팀 연결·공유** — 한 팀이 다른 팀을 불러 결과를 이어받고, 팀을 파일로 내보내거나 가져옵니다. 가져온 팀은 따로 표시합니다.
+- **루틴과 자동 업데이트** — 앱이 켜져 있는 동안 정한 시각에 실행합니다. 새 버전은 앱이 알려 주고 설치를 돕습니다.
+- **내장 AI 브라우저** — 웹 자료를 모으고 바뀐 내용을 알려 줍니다. 네이버 블로그에는 서식을 살려 글을 넣고 발행은 사람이 합니다. 캡차, 본인 인증, 결제 화면에서는 멈추고 넘깁니다.
+- **암호화 금고** — 비밀번호 같은 값은 암호화해 이 컴퓨터에 보관하고, AI에게는 이름표만 전달합니다. 저장한 사이트 계정은 `자동 로그인`을 눌러 채울 수 있습니다.
+- **직무별 스킬과 교훈** — 마케팅·영업·고객지원·기획·디자인·프로젝트·재무 스킬 23개를 AI 직원에게 장착하고, 실행에서 배운 점은 승인하면 다음부터 반영합니다. ([agency-agents-ko](https://github.com/jnMetaCode/agency-agents-ko), MIT를 바탕으로 정리)
 - **연습 모드** — AI 연결 없이 예시 결과로 흐름을 먼저 익힙니다.
 
 ## 지원하는 AI
@@ -53,12 +68,18 @@
 
 ## 아직 안 되는 것
 
-베타 테스트 버전입니다. 결제와 유료 요금제, TIMI 크레딧으로 실행하기, 다른 컴퓨터에서 원격 실행, PDF 지식 읽기는 지원하지 않습니다. Windows는 빌드 서버에서 앱 실행까지만 확인했고, 설치 파일 설치와 실제 사용은 확인 중입니다. MCP 서버는 목록 저장만 됩니다.
+베타 테스트 버전입니다.
 
-**과금 주의:** `실제 AI`의 이미지·영상 단계는 `gemini-api`가 설치돼 있으면 확인 없이 사용하므로 요금이 생길 수 있습니다.
+- 결제와 유료 요금제 구매, TIMI 크레딧으로 실행하기는 아직 없습니다. 기본 요금제에서는 루틴을 1개만 켤 수 있고 일부 템플릿은 잠겨 있습니다.
+- 다른 컴퓨터에서 원격 실행, PDF 지식 읽기는 지원하지 않습니다.
+- MCP 도구는 Claude Code를 쓰는 AI 직원에만 연결됩니다.
+- `PC 앱` 도구는 Mac에서만 동작합니다.
+- Windows는 빌드 서버에서 앱 실행까지만 확인했고, 설치 파일 설치와 실제 사용은 확인 중입니다.
+
+**과금 주의:** `실제 AI`의 이미지 단계는 엔진이 `자동 선택`이고 ComfyUI·SD WebUI가 꺼져 있으면, 영상 단계는 항상 `gemini-api`를 확인 없이 사용합니다(설치·API 키 연결 시). 요금이 생길 수 있습니다.
 
 ## 문제 알리기
 
 [Issues](https://github.com/sgustjd2/flowos/issues)에 운영체제, 앱 버전, 한 일과 나타난 메시지를 적어 주세요. 비밀번호나 키는 적지 마세요.
 
-이 저장소는 배포 전용이며 소스 코드는 공개하지 않습니다. 변경 내용은 [CHANGELOG](CHANGELOG.md)를 보세요.
+이 저장소는 배포 전용이며 소스 코드는 공개하지 않습니다.
