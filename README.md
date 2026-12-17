@@ -17,7 +17,7 @@
 </h3>
 
 <p align="center">
-  <img src="docs/assets/canvas.png" alt="TIMI의 에이전트 팀 화면. 시작 단계에서 AI 직원들로 이어지는 흐름과 실시간 작업 모니터가 보입니다." width="100%" />
+  <img src="docs/assets/canvas.png" alt="TIMI의 에이전트 팀 화면. 트렌드 리서처의 결과를 두 AI 직원이 동시에 받아 작업한 뒤 사람 승인과 파일 저장으로 이어지고, 아래에 실시간 작업 모니터가 보입니다." width="100%" />
 </p>
 
 ## 내려받기
