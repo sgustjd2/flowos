@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#F7F7F5">
+  <title>실행하고 결과 확인하기 | TIMI 사용 설명서</title>
+  <meta name="description" content="연습으로 흐름을 본 뒤 실제로 실행해요. 결과는 화면 아래와 오른쪽 탭, 기록에 남아요.">
+  <link rel="icon" href="../assets/icon.png" type="image/png">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="guide.css">
+  <script src="search.js" defer></script>
+</head>
+<body class="guide">
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="../">
+        <img src="../assets/icon.png" alt="" width="256" height="256">
+        <span>TIMI</span>
+      </a>
+      <a class="guide-home" href="index.html">사용 설명서</a>
+      <a class="btn btn-outline header-cta" href="../#download">다운로드</a>
+    </div>
+  </header>
+
+  <div class="wrap guide-layout">
+    <aside class="guide-side">
+      <form class="search" role="search">
+        <label for="q">설명서 검색</label>
+        <input id="q" type="search" placeholder="예: 루틴, 금고" autocomplete="off">
+        <p class="search-count" role="status"></p>
+        <ul class="search-results"></ul>
+      </form>
+      <details class="toc-mobile"><summary>전체 목차</summary><nav aria-label="설명서 목차"><ul><li><a href="index.html">설명서 첫 화면</a></li><li><a href="install.html">설치와 업데이트</a></li><li><a href="ai-connect.html">AI 연결</a></li><li><a href="screens.html">화면 구성</a></li><li><a href="create-team.html">팀 만들기</a></li><li><a href="edit-team.html">팀 수정</a></li><li><a href="run.html" aria-current="page">실행과 결과</a></li><li><a href="routine.html">루틴과 자동 운영</a></li><li><a href="browser-login.html">사이트 로그인·브라우저</a></li><li><a href="vault.html">금고와 개인정보</a></li><li><a href="troubleshooting.html">문제 해결</a></li></ul></nav></details>
+      <nav class="toc-wide" aria-label="설명서 목차"><ul><li><a href="index.html">설명서 첫 화면</a></li><li><a href="install.html">설치와 업데이트</a></li><li><a href="ai-connect.html">AI 연결</a></li><li><a href="screens.html">화면 구성</a></li><li><a href="create-team.html">팀 만들기</a></li><li><a href="edit-team.html">팀 수정</a></li><li><a href="run.html" aria-current="page">실행과 결과</a></li><li><a href="routine.html">루틴과 자동 운영</a></li><li><a href="browser-login.html">사이트 로그인·브라우저</a></li><li><a href="vault.html">금고와 개인정보</a></li><li><a href="troubleshooting.html">문제 해결</a></li></ul><a class="site-link" href="../">TIMI 홈으로</a></nav>
+    </aside>
+
+    <main id="main" tabindex="-1">
+      <h1>실행하고 결과 확인하기</h1>
+      <p class="lead">연습으로 흐름을 본 뒤 실제로 실행해요. 결과는 화면 아래와 오른쪽 탭, 기록에 남아요.</p>
+    <nav class="in-page" aria-label="이 글의 차례"><p>이 글의 차례</p><ul><li><a href="#mode">연습과 실제의 차이</a></li><li><a href="#first">한 번 돌려 보기</a></li><li><a href="#status">진행 상태 보기</a></li><li><a href="#approve">사람 승인</a></li><li><a href="#result">결과, 작업 기록, 파일</a></li><li><a href="#stop">중단하고 다시 실행하기</a></li></ul></nav>
+    <section aria-labelledby="mode">
+      <h2 id="mode">연습과 실제의 차이</h2>
+      <div class="table"><table><thead><tr><th scope="col"></th><th scope="col">연습 (빠른 데모)</th><th scope="col">실제 (실제 AI)</th></tr></thead><tbody><tr><td>AI 호출</td><td>부르지 않고 예시 결과를 보여 줘요</td><td>연결한 AI를 써요 (구독 사용량이 줄어요)</td></tr><tr><td>사이트</td><td>열거나 게시하지 않아요</td><td>게시 단계는 설정한 확인 방식에 따라 진행해요</td></tr><tr><td>용도</td><td>팀의 흐름 확인</td><td>진짜 결과 만들기</td></tr></tbody></table></div>
+<p>처음에는 연습이에요. <span class="ui">에이전트 팀</span> 위쪽의 <span class="ui">실제 AI</span> / <span class="ui">빠른 데모</span>에서 바꿔요.</p>
+<div class="note">이용 키로 연결한 AI나 외부 생성 서비스를 쓰면 실제 실행에서 요금이 나갈 수 있어요.</div>
+    </section>
+    <section aria-labelledby="first">
+      <h2 id="first">한 번 돌려 보기</h2>
+      <ol class="steps"><li>팀을 열고 오른쪽의 업무 지시를 확인해요.</li><li><span class="ui">팀 실행하기</span>를 눌러요.</li><li><strong>실행 전 확인</strong> 창에서 <span class="ui">연습</span> 또는 <span class="ui">실제</span>를 골라요. 멈춤·주의 항목이 있으면 옆의 버튼(설치하러 가기, 지금 로그인하기, 금고 열기 등)으로 해결하고 <span class="ui">다시 점검</span>을 눌러요.</li><li><span class="ui">실행</span>(주의가 있으면 <span class="ui">그래도 실행</span>)을 눌러요.</li></ol>
+<figure><a href="../assets/guide/preflight.png"><img src="../assets/guide/preflight.png" alt="실행 전 확인 창. 연습과 실제 선택, 준비 완료 표시, 실행 버튼이 있다" width="1280" height="800" loading="lazy"></a></figure>
+    </section>
+    <section aria-labelledby="status">
+      <h2 id="status">진행 상태 보기</h2>
+      <p>카드에는 대기, 작업 중, 승인 대기, 완료, 오류가 표시돼요. 작업판 아래 결과 띠도 상태를 알려 줘요.</p>
+<div class="table"><table><thead><tr><th scope="col">띠에 보이는 말</th><th scope="col">누를 것</th></tr></thead><tbody><tr><td>몇 단계 중 몇 단계 진행 중</td><td>자세히</td></tr><tr><td>확인이 필요해요</td><td>확인하기</td></tr><tr><td>완료했어요</td><td>결과 전체 보기 · 파일 열기</td></tr><tr><td>멈췄어요 · 이유</td><td>다시 실행</td></tr><tr><td>실행을 중단했어요</td><td>—</td></tr></tbody></table></div>
+<figure><a href="../assets/guide/run-waiting.png"><img src="../assets/guide/run-waiting.png" alt="승인을 기다리는 실행. 위쪽과 아래 띠에 확인이 필요하다고 나오고 실행 중단 버튼이 있다" width="1280" height="800" loading="lazy"></a></figure>
+    </section>
+    <section aria-labelledby="approve">
+      <h2 id="approve">사람 승인</h2>
+      <ol class="steps"><li><span class="ui">확인하기</span>를 눌러 승인 창을 열어요.</li><li>만들어진 글을 읽어요. <span class="ui">게시용 글로 복사</span>로 복사할 수도 있어요.</li><li>괜찮으면 <span class="ui">승인하고 계속</span>, 아니면 <span class="ui">중단</span>을 눌러요. 중단할 때 이유를 적으면 배운 점으로 저장돼요.</li></ol>
+<p><span class="ui">작게 보기</span>로 창을 접고 <span class="ui">팀 보기</span>로 해당 팀을 볼 수 있어요. 대시보드의 <strong>대표님 승인 대기</strong>에도 나와요.</p>
+<figure><a href="../assets/guide/approval.png"><img src="../assets/guide/approval.png" alt="승인 창. 만들어진 글 미리보기와 중단, 승인하고 계속 버튼이 있다" width="1280" height="800" loading="lazy"></a></figure>
+    </section>
+    <section aria-labelledby="result">
+      <h2 id="result">결과, 작업 기록, 파일</h2>
+      <ul><li><span class="ui">결과</span> 탭: 단계별 결과를 보고 <span class="ui">복사</span> 또는 <span class="ui">전체 복사</span></li><li><span class="ui">작업 기록</span> 탭: 진행하면서 남은 기록</li><li><span class="ui">파일</span> 탭: 만들어진 파일을 <span class="ui">미리보기</span>, <span class="ui">열기</span>, <span class="ui">폴더에서 보기</span></li></ul>
+<figure><a href="../assets/guide/result-tab.png"><img src="../assets/guide/result-tab.png" alt="결과 탭. 단계별 결과와 복사 버튼이 있다" width="1280" height="800" loading="lazy"></a></figure>
+<figure><a href="../assets/guide/files-tab.png"><img src="../assets/guide/files-tab.png" alt="파일 탭. 만든 이미지와 문서 파일에 미리보기, 열기, 폴더에서 보기 버튼이 있다" width="1280" height="800" loading="lazy"></a></figure>
+<p>지난 결과는 <a href="screens.html#records">기록</a>에서 날짜별로 볼 수 있어요.</p>
+    </section>
+    <section aria-labelledby="stop">
+      <h2 id="stop">중단하고 다시 실행하기</h2>
+      <p>실행 중에는 위쪽 버튼이 <span class="ui">실행 중단</span>으로 바뀌어요. 결과 띠의 <span class="ui">다시 실행</span>은 처음부터 새로 실행해요. 실패한 실행은 기록에서 <span class="ui">실패한 단계부터 다시 실행</span>으로 이어서 할 수 있어요.</p>
+<div class="note">글을 올리는 팀은 다시 실행하기 전에 이미 올라간 글이 있는지 확인하세요.</div>
+    </section>
+    <nav class="pager" aria-label="이전 글과 다음 글">
+      <a href="edit-team.html" rel="prev"><span>이전</span>팀 수정</a>
+      <a class="next" href="routine.html" rel="next"><span>다음</span>루틴과 자동 운영</a>
+    </nav>
+      <p class="back"><a href="../">TIMI 홈으로</a></p>
+    </main>
+  </div>
+</body>
+</html>

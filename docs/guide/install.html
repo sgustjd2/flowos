@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#F7F7F5">
+  <title>설치와 첫 실행, 업데이트 | TIMI 사용 설명서</title>
+  <meta name="description" content="Mac과 Windows에 설치하고, 처음 켤 때 나오는 경고 창을 넘기는 방법이에요.">
+  <link rel="icon" href="../assets/icon.png" type="image/png">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="guide.css">
+  <script src="search.js" defer></script>
+</head>
+<body class="guide">
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="../">
+        <img src="../assets/icon.png" alt="" width="256" height="256">
+        <span>TIMI</span>
+      </a>
+      <a class="guide-home" href="index.html">사용 설명서</a>
+      <a class="btn btn-outline header-cta" href="../#download">다운로드</a>
+    </div>
+  </header>
+
+  <div class="wrap guide-layout">
+    <aside class="guide-side">
+      <form class="search" role="search">
+        <label for="q">설명서 검색</label>
+        <input id="q" type="search" placeholder="예: 루틴, 금고" autocomplete="off">
+        <p class="search-count" role="status"></p>
+        <ul class="search-results"></ul>
+      </form>
+      <details class="toc-mobile"><summary>전체 목차</summary><nav aria-label="설명서 목차"><ul><li><a href="index.html">설명서 첫 화면</a></li><li><a href="install.html" aria-current="page">설치와 업데이트</a></li><li><a href="ai-connect.html">AI 연결</a></li><li><a href="screens.html">화면 구성</a></li><li><a href="create-team.html">팀 만들기</a></li><li><a href="edit-team.html">팀 수정</a></li><li><a href="run.html">실행과 결과</a></li><li><a href="routine.html">루틴과 자동 운영</a></li><li><a href="browser-login.html">사이트 로그인·브라우저</a></li><li><a href="vault.html">금고와 개인정보</a></li><li><a href="troubleshooting.html">문제 해결</a></li></ul></nav></details>
+      <nav class="toc-wide" aria-label="설명서 목차"><ul><li><a href="index.html">설명서 첫 화면</a></li><li><a href="install.html" aria-current="page">설치와 업데이트</a></li><li><a href="ai-connect.html">AI 연결</a></li><li><a href="screens.html">화면 구성</a></li><li><a href="create-team.html">팀 만들기</a></li><li><a href="edit-team.html">팀 수정</a></li><li><a href="run.html">실행과 결과</a></li><li><a href="routine.html">루틴과 자동 운영</a></li><li><a href="browser-login.html">사이트 로그인·브라우저</a></li><li><a href="vault.html">금고와 개인정보</a></li><li><a href="troubleshooting.html">문제 해결</a></li></ul><a class="site-link" href="../">TIMI 홈으로</a></nav>
+    </aside>
+
+    <main id="main" tabindex="-1">
+      <h1>설치와 첫 실행, 업데이트</h1>
+      <p class="lead">Mac과 Windows에 설치하고, 처음 켤 때 나오는 경고 창을 넘기는 방법이에요.</p>
+    <nav class="in-page" aria-label="이 글의 차례"><p>이 글의 차례</p><ul><li><a href="#download">내려받을 파일 고르기</a></li><li><a href="#mac">Mac에 설치하기</a></li><li><a href="#windows">Windows에 설치하기</a></li><li><a href="#first">처음 켜면 보이는 것</a></li><li><a href="#keychain">Mac에서 키체인 허용 창이 뜰 때</a></li><li><a href="#update">업데이트하기</a></li><li><a href="#tray">창을 닫았을 때와 완전히 끄기</a></li></ul></nav>
+    <section aria-labelledby="download">
+      <h2 id="download">내려받을 파일 고르기</h2>
+      <p><a href="../#download">다운로드 화면</a>에서 내 컴퓨터에 맞는 파일을 받아요.</p>
+<div class="table"><table><thead><tr><th scope="col">내 컴퓨터</th><th scope="col">받을 파일</th></tr></thead><tbody><tr><td>Apple Silicon Mac (M1 이후 칩)</td><td>TIMI-mac-arm64.dmg</td></tr><tr><td>Intel Mac</td><td>TIMI-mac-x64.dmg</td></tr><tr><td>Windows</td><td>TIMI-win-x64.exe</td></tr></tbody></table></div>
+<p>Mac의 칩 종류는 화면 왼쪽 위 Apple 메뉴의 <span class="ui">이 Mac에 관하여</span>에서 볼 수 있어요.</p>
+<p>TIMI는 아직 정식 코드 서명을 하지 않았어요. 그래서 처음 켤 때 운영체제가 경고를 띄워요. 아래 방법은 TIMI 배포 페이지에서 받은 파일에만 쓰세요. 릴리스마다 올라오는 SHA256SUMS.txt로 받은 파일이 같은지 확인할 수 있어요.</p>
+    </section>
+    <section aria-labelledby="mac">
+      <h2 id="mac">Mac에 설치하기</h2>
+      <ol class="steps"><li>받은 dmg 파일을 열고 TIMI를 <strong>응용 프로그램</strong> 폴더로 옮겨요.</li><li>TIMI를 한 번 열어요. 경고 창이 뜨며 열리지 않으면 창을 닫아요.</li><li>Mac의 <strong>시스템 설정 → 개인정보 보호 및 보안</strong>으로 가서 아래쪽의 <span class="ui">그래도 열기</span>를 눌러요.</li><li>다시 TIMI를 열어요.</li></ol>
+<div class="note">"손상되었다"는 말이 나오면: 터미널 앱을 열고 <code>xattr -cr /Applications/TIMI.app</code> 을 붙여 넣어 실행한 뒤 다시 열어요. 이 명령은 TIMI 배포 페이지에서 받은 파일에만 쓰세요.</div>
+    </section>
+    <section aria-labelledby="windows">
+      <h2 id="windows">Windows에 설치하기</h2>
+      <ol class="steps"><li>받은 exe 파일을 실행해요.</li><li>파란 보호 창(SmartScreen)이 뜨면 <span class="ui">추가 정보</span>를 누르고 <span class="ui">실행</span>을 눌러요.</li><li>설치 창의 안내를 따라가요. 설치할 폴더를 직접 고를 수 있어요.</li></ol>
+<div class="note">Windows는 지금 빌드 서버에서 앱이 켜지는 것까지만 확인했어요. 설치 파일 설치와 실제 사용은 확인 중이에요.</div>
+    </section>
+    <section aria-labelledby="first">
+      <h2 id="first">처음 켜면 보이는 것</h2>
+      <p>대시보드의 <strong>처음 시작하기</strong> 안내가 두 가지를 알려 줘요. <span class="ui">AI 앱 연결하기</span>로 AI를 연결하고, <span class="ui">지금 한 번 돌려 보기</span>로 연습 실행을 해 볼 수 있어요.</p>
+<figure><a href="../assets/guide/dashboard.png"><img src="../assets/guide/dashboard.png" alt="TIMI 대시보드. 왼쪽에 메뉴, 가운데에 팀 수와 루틴 수, 실행할 AI 팀 목록이 있다" width="1280" height="800" loading="lazy"></a></figure>
+    </section>
+    <section aria-labelledby="keychain">
+      <h2 id="keychain">Mac에서 키체인 허용 창이 뜰 때</h2>
+      <p>TIMI는 로그인 정보와 금고를 지키려고 Mac의 키체인을 써요. 업데이트한 뒤 처음 켤 때 "TIMI를 켜고 있어요. 키체인 허용 창이 뜨면 '항상 허용'을 눌러 주세요."라는 안내가 한 번 나와요. 이어서 Mac의 키체인 창이 뜨면 <span class="ui">항상 허용</span>을 눌러요.</p>
+    </section>
+    <section aria-labelledby="update">
+      <h2 id="update">업데이트하기</h2>
+      <p><span class="ui">새 버전 자동 내려받기 · 실행 시 설치</span>가 처음부터 켜져 있어요. 새 버전이 준비되면 화면 위쪽에 안내 버튼이 보여요.</p>
+<ol class="steps"><li>왼쪽 아래 <span class="ui">AI 연결 & 설정</span> → <span class="ui">구독 AI 앱</span>을 열어요.</li><li><strong>TIMI 앱 · 구독 AI 업데이트</strong>에서 <span class="ui">지금 버전 확인</span>을 눌러요.</li><li>새 버전이 있으면 화면의 안내에 따라 <span class="ui">재시작 설치</span>를 눌러요.</li></ol>
+<p>TIMI는 받은 파일이 올바른지 확인한 뒤에만 설치해요. 앱이 있는 폴더에 쓸 수 없으면 설치되지 않으니, 그때는 배포 페이지에서 새 파일을 받아 다시 설치하세요.</p>
+    </section>
+    <section aria-labelledby="tray">
+      <h2 id="tray">창을 닫았을 때와 완전히 끄기</h2>
+      <p><span class="ui">창 닫을 때 트레이에 숨기기</span>를 켜면 창을 닫아도 TIMI가 트레이(Mac은 화면 위 메뉴 막대)에 남아 루틴을 실행해요. 처음에는 꺼져 있어요.</p>
+<p>트레이 메뉴에는 <span class="ui">TIMI 열기</span>, <span class="ui">트레이로 숨기기</span>, <span class="ui">자동 운영</span>, <span class="ui">팀 빠른 실행</span>, <span class="ui">업데이트 확인</span>, <span class="ui">TIMI 완전 종료</span>가 있어요.</p>
+<p>같은 곳의 <span class="ui">실행 결과 알림</span>은 끄기, 실패만 알리기(처음 값), 모두 알리기 중에 고를 수 있어요.</p>
+    </section>
+    <nav class="pager" aria-label="이전 글과 다음 글">
+      <a href="index.html" rel="prev"><span>이전</span>설명서 첫 화면</a>
+      <a class="next" href="ai-connect.html" rel="next"><span>다음</span>AI 연결</a>
+    </nav>
+      <p class="back"><a href="../">TIMI 홈으로</a></p>
+    </main>
+  </div>
+</body>
+</html>

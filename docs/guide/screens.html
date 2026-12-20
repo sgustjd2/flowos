@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#F7F7F5">
+  <title>화면 구성 한눈에 보기 | TIMI 사용 설명서</title>
+  <meta name="description" content="왼쪽 메뉴 네 개와 설정 화면이 무엇을 하는 곳인지 알려 드려요.">
+  <link rel="icon" href="../assets/icon.png" type="image/png">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="guide.css">
+  <script src="search.js" defer></script>
+</head>
+<body class="guide">
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="../">
+        <img src="../assets/icon.png" alt="" width="256" height="256">
+        <span>TIMI</span>
+      </a>
+      <a class="guide-home" href="index.html">사용 설명서</a>
+      <a class="btn btn-outline header-cta" href="../#download">다운로드</a>
+    </div>
+  </header>
+
+  <div class="wrap guide-layout">
+    <aside class="guide-side">
+      <form class="search" role="search">
+        <label for="q">설명서 검색</label>
+        <input id="q" type="search" placeholder="예: 루틴, 금고" autocomplete="off">
+        <p class="search-count" role="status"></p>
+        <ul class="search-results"></ul>
+      </form>
+      <details class="toc-mobile"><summary>전체 목차</summary><nav aria-label="설명서 목차"><ul><li><a href="index.html">설명서 첫 화면</a></li><li><a href="install.html">설치와 업데이트</a></li><li><a href="ai-connect.html">AI 연결</a></li><li><a href="screens.html" aria-current="page">화면 구성</a></li><li><a href="create-team.html">팀 만들기</a></li><li><a href="edit-team.html">팀 수정</a></li><li><a href="run.html">실행과 결과</a></li><li><a href="routine.html">루틴과 자동 운영</a></li><li><a href="browser-login.html">사이트 로그인·브라우저</a></li><li><a href="vault.html">금고와 개인정보</a></li><li><a href="troubleshooting.html">문제 해결</a></li></ul></nav></details>
+      <nav class="toc-wide" aria-label="설명서 목차"><ul><li><a href="index.html">설명서 첫 화면</a></li><li><a href="install.html">설치와 업데이트</a></li><li><a href="ai-connect.html">AI 연결</a></li><li><a href="screens.html" aria-current="page">화면 구성</a></li><li><a href="create-team.html">팀 만들기</a></li><li><a href="edit-team.html">팀 수정</a></li><li><a href="run.html">실행과 결과</a></li><li><a href="routine.html">루틴과 자동 운영</a></li><li><a href="browser-login.html">사이트 로그인·브라우저</a></li><li><a href="vault.html">금고와 개인정보</a></li><li><a href="troubleshooting.html">문제 해결</a></li></ul><a class="site-link" href="../">TIMI 홈으로</a></nav>
+    </aside>
+
+    <main id="main" tabindex="-1">
+      <h1>화면 구성 한눈에 보기</h1>
+      <p class="lead">왼쪽 메뉴 네 개와 설정 화면이 무엇을 하는 곳인지 알려 드려요.</p>
+    <nav class="in-page" aria-label="이 글의 차례"><p>이 글의 차례</p><ul><li><a href="#side">왼쪽 메뉴</a></li><li><a href="#dashboard">대시보드</a></li><li><a href="#family">내 티미 패밀리</a></li><li><a href="#team">에이전트 팀</a></li><li><a href="#records">기록</a></li><li><a href="#settings">AI 연결 &amp; 설정</a></li></ul></nav>
+    <section aria-labelledby="side">
+      <h2 id="side">왼쪽 메뉴</h2>
+      <div class="table"><table><thead><tr><th scope="col">메뉴</th><th scope="col">하는 일</th></tr></thead><tbody><tr><td>대시보드</td><td>오늘 상황 확인, 팀 바로 실행, 승인하기</td></tr><tr><td>내 티미 패밀리</td><td>만든 팀 모아 보기, 즐겨찾기, 스킬·도구·로그인</td></tr><tr><td>에이전트 팀</td><td>팀을 고치고 실행하는 작업판</td></tr><tr><td>기록</td><td>날짜별 실행 결과와 메모</td></tr><tr><td>AI 연결 &amp; 설정 (아래쪽)</td><td>AI 연결, 금고, 앱 설정</td></tr></tbody></table></div>
+<p>메뉴 아래에는 <strong>구독 사용량</strong> 상자와 <span class="ui">자동 운영</span> 스위치가 있어요.</p>
+    </section>
+    <section aria-labelledby="dashboard">
+      <h2 id="dashboard">대시보드</h2>
+      <figure><a href="../assets/guide/dashboard.png"><img src="../assets/guide/dashboard.png" alt="대시보드 화면" width="1280" height="800" loading="lazy"></a></figure>
+<ul><li><strong>내 AI 팀 · 활성 루틴 · 승인 대기 · 오늘 완료</strong> 숫자</li><li><strong>빠른 1줄 지시</strong>: AI를 고르고 한 줄을 적은 뒤 <span class="ui">실행</span></li><li><strong>바로 실행할 AI 팀</strong>: <span class="ui">바로 실행</span> 또는 <span class="ui">팀 수정</span></li><li><strong>대표님 승인 대기</strong>: 확인을 기다리는 일</li><li><strong>완료 브리핑</strong>: 최근 결과 8건, <span class="ui">열기</span>·<span class="ui">폴더 보기</span></li><li><strong>예약된 자동 루틴</strong>과 <span class="ui">+ 새 루틴</span></li></ul>
+    </section>
+    <section aria-labelledby="family">
+      <h2 id="family">내 티미 패밀리</h2>
+      <figure><a href="../assets/guide/family.png"><img src="../assets/guide/family.png" alt="내 티미 패밀리의 팀 목록. 분류 버튼, 팀 이름 검색, 가져오기 버튼, 팀 카드가 있다" width="1280" height="800" loading="lazy"></a></figure>
+<ul><li><span class="ui">팀 목록</span>: 분류와 이름으로 팀을 찾고 <span class="ui">열기</span>. 카드의 ⋯ 메뉴에 정보 수정, 복제, 파일로 내보내기, 이전 버전, 삭제가 있어요.</li><li><span class="ui">즐겨찾기 직원·도구</span>: 저장해 둔 직원과 도구를 고치거나 지워요.</li><li><span class="ui">스킬·도구·로그인</span>: 사이트 로그인 열기, 스킬 추가, GitHub에서 가져오기, 외부 도구(MCP) 관리</li></ul>
+<figure><a href="../assets/guide/skills.png"><img src="../assets/guide/skills.png" alt="스킬·도구·로그인 탭. 왼쪽에 로그인 연결, 오른쪽에 스킬 양식 목록이 있다" width="1280" height="800" loading="lazy"></a></figure>
+    </section>
+    <section aria-labelledby="team">
+      <h2 id="team">에이전트 팀</h2>
+      <figure><a href="../assets/guide/canvas-new.png"><img src="../assets/guide/canvas-new.png" alt="에이전트 팀 작업판. 가운데에 단계 카드가 이어져 있고 오른쪽에 설정 패널이 있다" width="1280" height="800" loading="lazy"></a></figure>
+<p>위쪽에서 팀을 고르고 실행해요. 가운데는 단계 카드를 놓는 작업판, 오른쪽은 고른 단계의 <span class="ui">설정</span>·<span class="ui">결과</span>·<span class="ui">작업 기록</span>·<span class="ui">파일</span> 탭이에요. 아래 띠에는 실행 상태와 결과가 나와요.</p>
+    </section>
+    <section aria-labelledby="records">
+      <h2 id="records">기록</h2>
+      <figure><a href="../assets/guide/records.png"><img src="../assets/guide/records.png" alt="기록 화면. 달력과 선택한 날짜의 실행 결과, 메모 칸이 있다" width="1280" height="800" loading="lazy"></a></figure>
+<p>달력에서 날짜를 누르면 그날의 실행 결과가 보여요. 메모를 적고 <span class="ui">메모 저장</span>을 누를 수 있어요. <span class="ui">AI 주간 리뷰 생성</span> 버튼도 있어요. 실패한 실행에는 <span class="ui">실패한 단계부터 다시 실행</span>이 나와요. 그 뒤 팀을 고쳤다면 <span class="ui">처음부터 실행</span>이 나와요.</p>
+    </section>
+    <section aria-labelledby="settings">
+      <h2 id="settings">AI 연결 &amp; 설정</h2>
+      <div class="table"><table><thead><tr><th scope="col">탭</th><th scope="col">하는 일</th></tr></thead><tbody><tr><td>구독 AI 앱</td><td>업데이트 설정, 구독 AI 설치·로그인 (<a href="ai-connect.html">AI 연결</a>)</td></tr><tr><td>로컬 서빙 모델</td><td>내 컴퓨터의 AI 모델, 외부 생성 AI 서비스</td></tr><tr><td>개인정보 금고</td><td>비밀번호와 사이트 로그인 (<a href="vault.html">금고</a>)</td></tr><tr><td>컴퓨터(머신)</td><td>연결된 컴퓨터 목록 (다른 컴퓨터에서 원격 실행은 아직 지원하지 않아요)</td></tr><tr><td>도구·스킬·지식</td><td>휴대폰(텔레그램) 알림, 로그인 브라우저, 이미지·영상 사이트 로그인, 외부 도구, 스킬</td></tr></tbody></table></div>
+<figure><a href="../assets/guide/settings-tools.png"><img src="../assets/guide/settings-tools.png" alt="도구·스킬·지식 탭. 휴대폰 알림, 내장 AI 브라우저, 이미지·영상 사이트 로그인 버튼이 있다" width="1280" height="800" loading="lazy"></a></figure>
+    </section>
+    <nav class="pager" aria-label="이전 글과 다음 글">
+      <a href="ai-connect.html" rel="prev"><span>이전</span>AI 연결</a>
+      <a class="next" href="create-team.html" rel="next"><span>다음</span>팀 만들기</a>
+    </nav>
+      <p class="back"><a href="../">TIMI 홈으로</a></p>
+    </main>
+  </div>
+</body>
+</html>

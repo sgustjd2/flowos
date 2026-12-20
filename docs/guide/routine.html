@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#F7F7F5">
+  <title>루틴과 자동 운영 | TIMI 사용 설명서</title>
+  <meta name="description" content="정해진 시간이나 폴더에 새 파일이 들어올 때 팀이 알아서 실행되게 해요.">
+  <link rel="icon" href="../assets/icon.png" type="image/png">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="guide.css">
+  <script src="search.js" defer></script>
+</head>
+<body class="guide">
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="../">
+        <img src="../assets/icon.png" alt="" width="256" height="256">
+        <span>TIMI</span>
+      </a>
+      <a class="guide-home" href="index.html">사용 설명서</a>
+      <a class="btn btn-outline header-cta" href="../#download">다운로드</a>
+    </div>
+  </header>
+
+  <div class="wrap guide-layout">
+    <aside class="guide-side">
+      <form class="search" role="search">
+        <label for="q">설명서 검색</label>
+        <input id="q" type="search" placeholder="예: 루틴, 금고" autocomplete="off">
+        <p class="search-count" role="status"></p>
+        <ul class="search-results"></ul>
+      </form>
+      <details class="toc-mobile"><summary>전체 목차</summary><nav aria-label="설명서 목차"><ul><li><a href="index.html">설명서 첫 화면</a></li><li><a href="install.html">설치와 업데이트</a></li><li><a href="ai-connect.html">AI 연결</a></li><li><a href="screens.html">화면 구성</a></li><li><a href="create-team.html">팀 만들기</a></li><li><a href="edit-team.html">팀 수정</a></li><li><a href="run.html">실행과 결과</a></li><li><a href="routine.html" aria-current="page">루틴과 자동 운영</a></li><li><a href="browser-login.html">사이트 로그인·브라우저</a></li><li><a href="vault.html">금고와 개인정보</a></li><li><a href="troubleshooting.html">문제 해결</a></li></ul></nav></details>
+      <nav class="toc-wide" aria-label="설명서 목차"><ul><li><a href="index.html">설명서 첫 화면</a></li><li><a href="install.html">설치와 업데이트</a></li><li><a href="ai-connect.html">AI 연결</a></li><li><a href="screens.html">화면 구성</a></li><li><a href="create-team.html">팀 만들기</a></li><li><a href="edit-team.html">팀 수정</a></li><li><a href="run.html">실행과 결과</a></li><li><a href="routine.html" aria-current="page">루틴과 자동 운영</a></li><li><a href="browser-login.html">사이트 로그인·브라우저</a></li><li><a href="vault.html">금고와 개인정보</a></li><li><a href="troubleshooting.html">문제 해결</a></li></ul><a class="site-link" href="../">TIMI 홈으로</a></nav>
+    </aside>
+
+    <main id="main" tabindex="-1">
+      <h1>루틴과 자동 운영</h1>
+      <p class="lead">정해진 시간이나 폴더에 새 파일이 들어올 때 팀이 알아서 실행되게 해요.</p>
+    <nav class="in-page" aria-label="이 글의 차례"><p>이 글의 차례</p><ul><li><a href="#before">먼저 알아 둘 것</a></li><li><a href="#create">정해진 시간에 실행하기</a></li><li><a href="#folder">폴더에 새 파일이 들어오면 실행하기</a></li><li><a href="#manage">루틴 켜고 끄기</a></li><li><a href="#autopilot">자동 운영</a></li></ul></nav>
+    <section aria-labelledby="before">
+      <h2 id="before">먼저 알아 둘 것</h2>
+      <ul><li>루틴은 TIMI가 켜져 있는 동안에만 실행돼요. 창을 닫아도 실행되게 하려면 <a href="install.html#tray">트레이에 숨기기</a>를 켜세요.</li><li>루틴의 연습·실제는 설정된 실행 방식(<span class="ui">실제 AI</span> / <span class="ui">빠른 데모</span>)을 따라요.</li><li>실행 전 점검에 걸리면 실패 기록이 남고 알림이 와요.</li></ul>
+    </section>
+    <section aria-labelledby="create">
+      <h2 id="create">정해진 시간에 실행하기</h2>
+      <ol class="steps"><li><span class="ui">에이전트 팀</span> 위쪽의 <span class="ui">루틴 등록</span>(또는 대시보드의 <span class="ui">+ 새 루틴</span>)을 눌러요.</li><li>팀을 고르고 루틴 이름을 적어요. 비워 두면 팀 이름을 써요.</li><li><span class="ui">정해진 시각</span>(시간 선택) 또는 <span class="ui">일정 간격</span>(30분, 1·2·4시간마다)을 골라요.</li><li>실행 요일을 눌러 고른 뒤 <span class="ui">루틴 저장</span>을 눌러요.</li></ol>
+<figure><a href="../assets/guide/routine-modal.png"><img src="../assets/guide/routine-modal.png" alt="새 자동화 루틴 등록 창. 팀 선택, 루틴 이름, 정해진 시각, 실행 요일, 루틴 저장 버튼이 있다" width="1280" height="800" loading="lazy"></a></figure>
+    </section>
+    <section aria-labelledby="folder">
+      <h2 id="folder">폴더에 새 파일이 들어오면 실행하기</h2>
+      <ol class="steps"><li>팀의 시작 단계를 고르고 <span class="ui">폴더에 새 파일이 들어오면</span>을 눌러요.</li><li><span class="ui">폴더 고르기</span>로 폴더를 정해요(데스크톱 앱에서만). 내 사용자 폴더 안의 일반 폴더여야 해요.</li><li>파일 종류(전체, 문서, 이미지, 표)와, 필요하면 <span class="ui">글 파일 내용도 함께 전달</span>을 골라요.</li><li>사람 승인 단계를 <span class="ui">항상 승인 받기</span>로 둘지 <span class="ui">승인 건너뛰기</span>로 할지 정해요. 건너뛰기를 골라도 게시, 발송, 결제, 금고, 로그인은 계속 승인을 받아요.</li><li><span class="ui">루틴 등록</span>에서 <span class="ui">일이 생기면</span>을 골라 저장해요.</li></ol>
+<p>고른 폴더 바로 안에 새로 들어온 파일만 살펴요. 하위 폴더는 보지 않아요.</p>
+<div class="note">시작 단계가 "직접 실행"으로 되어 있으면 등록 창이 알려 줘요. <span class="ui">이 팀의 시작 단계 열기</span>를 눌러 시작 조건을 바꾸세요.</div>
+    </section>
+    <section aria-labelledby="manage">
+      <h2 id="manage">루틴 켜고 끄기</h2>
+      <p>대시보드의 루틴 카드에서 <span class="ui">실행</span>으로 바로 돌리거나, 스위치로 켜고 끄거나, 지울 수 있어요. 3번 연속 실패하면 자동으로 멈춰요. <span class="ui">기록 보기</span>로 이유를 확인하고 <span class="ui">다시 켜기</span>를 누르세요.</p>
+    </section>
+    <section aria-labelledby="autopilot">
+      <h2 id="autopilot">자동 운영</h2>
+      <p>왼쪽 아래 <span class="ui">자동 운영</span>을 켜면 <strong>루틴으로 시작한 실행에서 '사람 승인' 단계만</strong> 건너뛰어요. 직접 누른 실행에는 적용되지 않아요.</p>
+<p>사이트 게시 단계의 <strong>발행 전 확인</strong>은 자동 운영과 별개예요. 게시 확인은 <a href="browser-login.html#publish">글 올리기</a>에서 정해요.</p>
+<div class="note">사람 승인을 건너뛰면 결과를 확인하지 않은 채 다음 단계가 진행돼요. 결과를 충분히 믿을 수 있을 때만 켜세요.</div>
+    </section>
+    <nav class="pager" aria-label="이전 글과 다음 글">
+      <a href="run.html" rel="prev"><span>이전</span>실행과 결과</a>
+      <a class="next" href="browser-login.html" rel="next"><span>다음</span>사이트 로그인·브라우저</a>
+    </nav>
+      <p class="back"><a href="../">TIMI 홈으로</a></p>
+    </main>
+  </div>
+</body>
+</html>
