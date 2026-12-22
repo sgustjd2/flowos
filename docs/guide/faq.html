@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#F7F7F5">
+  <title>자주 묻는 질문 | TIMI 사용 설명서</title>
+  <meta name="description" content="처음 쓰는 분들이 궁금해할 만한 것을 모았어요.">
+  <link rel="icon" href="../assets/icon.png" type="image/png">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="guide.css">
+  <script src="search.js" defer></script>
+</head>
+<body class="guide">
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="../">
+        <img src="../assets/icon.png" alt="" width="256" height="256">
+        <span>TIMI</span>
+      </a>
+      <a class="guide-home" href="index.html">사용 설명서</a>
+      <a class="btn btn-outline header-cta" href="../#download">다운로드</a>
+    </div>
+  </header>
+
+  <div class="wrap guide-layout">
+    <aside class="guide-side">
+      <form class="search" role="search">
+        <label for="q">설명서 검색</label>
+        <input id="q" type="search" placeholder="예: 루틴, 금고" autocomplete="off">
+        <p class="search-count" role="status"></p>
+        <ul class="search-results"></ul>
+      </form>
+      <details class="toc-mobile"><summary>전체 목차</summary><nav aria-label="설명서 목차"><ul><li><a href="index.html">설명서 첫 화면</a></li><li><a href="install.html">설치와 첫 실행</a></li><li><a href="ai-connect.html">AI 연결</a></li><li><a href="screens.html">화면 구성</a></li><li><a href="create-team.html">팀 만들기</a></li><li><a href="edit-team.html">팀 수정</a></li><li><a href="run.html">실행과 결과</a></li><li><a href="examples.html">따라 하기 예제</a></li><li><a href="routine.html">루틴과 자동 운영</a></li><li><a href="browser-login.html">사이트 로그인·브라우저</a></li><li><a href="vault.html">금고와 개인정보</a></li><li><a href="phone-notify.html">휴대폰 알림</a></li><li><a href="troubleshooting.html">문제 해결</a></li><li><a href="faq.html" aria-current="page">자주 묻는 질문</a></li></ul></nav></details>
+      <nav class="toc-wide" aria-label="설명서 목차"><ul><li><a href="index.html">설명서 첫 화면</a></li><li><a href="install.html">설치와 첫 실행</a></li><li><a href="ai-connect.html">AI 연결</a></li><li><a href="screens.html">화면 구성</a></li><li><a href="create-team.html">팀 만들기</a></li><li><a href="edit-team.html">팀 수정</a></li><li><a href="run.html">실행과 결과</a></li><li><a href="examples.html">따라 하기 예제</a></li><li><a href="routine.html">루틴과 자동 운영</a></li><li><a href="browser-login.html">사이트 로그인·브라우저</a></li><li><a href="vault.html">금고와 개인정보</a></li><li><a href="phone-notify.html">휴대폰 알림</a></li><li><a href="troubleshooting.html">문제 해결</a></li><li><a href="faq.html" aria-current="page">자주 묻는 질문</a></li></ul><a class="site-link" href="../">TIMI 홈으로</a></nav>
+    </aside>
+
+    <main id="main" tabindex="-1">
+      <h1>자주 묻는 질문</h1>
+      <p class="lead">처음 쓰는 분들이 궁금해할 만한 것을 모았어요.</p>
+    <nav class="in-page" aria-label="이 글의 차례"><p>이 글의 차례</p><ul><li><a href="#cost">요금과 사용량</a></li><li><a href="#start">시작하기</a></li><li><a href="#run">실행과 결과</a></li><li><a href="#routine">자동 실행</a></li><li><a href="#phone">휴대폰</a></li><li><a href="#privacy">개인정보</a></li><li><a href="#team">팀 고치기</a></li></ul></nav>
+    <section aria-labelledby="cost">
+      <h2 id="cost">요금과 사용량</h2>
+<h3>TIMI는 무료인가요?</h3>
+<p>지금은 베타 기간이라 TIMI 기능이 모두 무료예요. 연결해서 쓰는 AI의 구독료나 이용료는 각 서비스에 따로 내요.</p>
+<h3>돈이 더 나갈 수 있나요?</h3>
+<p>구독 계정으로 로그인한 AI는 구독에 들어 있는 사용량을 써요. 이용 키(API 키)로 연결한 AI와 <strong>외부 생성 AI 서비스</strong>는 쓴 만큼 요금이 나갈 수 있어요. 카드에 <strong>구독 로그인 완료</strong>라고 나오면 구독으로 쓰고 있는 거예요.</p>
+<h3>한 번 실행하면 AI를 몇 번 부르나요?</h3>
+<p>보통 AI 직원 한 명에 한 번이에요. <a href="examples.html#before">예제</a>의 팀은 AI 직원이 2명이라 2번씩 불렀어요. 새 팀을 AI가 짜 줄 때도 한 번 써요. 연습은 0번이에요.</p>
+<h3>사용량은 어디서 보나요?</h3>
+<p>왼쪽 아래 <strong>구독 사용량</strong>을 눌러요. Claude는 <a href="ai-connect.html#usage">따로 켜야</a> 보여요.</p>
+    </section>
+    <section aria-labelledby="start">
+      <h2 id="start">시작하기</h2>
+<h3>AI 구독이 없어도 쓸 수 있나요?</h3>
+<p>연습 실행으로 흐름은 볼 수 있어요. 진짜 결과를 만들려면 구독 AI나 이용 키, 또는 <a href="ai-connect.html#local">내 컴퓨터에서 도는 AI</a>가 하나 필요해요.</p>
+<h3>어떤 AI를 먼저 연결하면 좋나요?</h3>
+<p>이미 구독 중인 것을 연결하세요. 이 설명서의 예제는 Claude Code로 돌렸어요. 인터넷 창을 직접 다루는 일은 Claude, Codex, 내 PC 모델만 할 수 있어요.</p>
+<h3>무엇부터 해 보면 되나요?</h3>
+<p><a href="examples.html#ex1">예제 1</a>이 가장 짧아요. 적을 글도 이미 들어 있어요.</p>
+<h3>코딩을 알아야 하나요?</h3>
+<p>아니요. 시키고 싶은 일을 평소 말로 적으면 돼요.</p>
+    </section>
+    <section aria-labelledby="run">
+      <h2 id="run">실행과 결과</h2>
+<h3>결과가 매번 달라요</h3>
+<p>AI가 새로 쓰기 때문이에요. 모양을 맞추고 싶으면 <a href="edit-team.html#agent">업무 지시</a>에 글자 수, 말투, 꼭 넣을 것을 적으세요.</p>
+<h3>결과를 그대로 써도 되나요?</h3>
+<p>날짜, 가격, 이름, 통계는 꼭 직접 확인하세요. AI는 틀린 내용을 그럴듯하게 쓸 때가 있어요.</p>
+<h3>만든 파일은 어디에 있나요?</h3>
+<p>오른쪽 패널의 <span class="ui">[파일]</span> 탭에서 <span class="ui">[폴더에서 보기]</span>를 눌러요. <a href="run.html#result">자세한 순서</a></p>
+<h3>실행 중에 다른 일을 해도 되나요?</h3>
+<p>네. 다른 메뉴로 가거나 창을 작게 해도 돼요. TIMI를 완전히 끄면 멈춰요.</p>
+<h3>연습인데 실제로 글이 올라가지는 않나요?</h3>
+<p>연습은 AI를 부르지 않고 사이트도 열지 않아요. 글이 올라가지 않아요.</p>
+<h3>AI가 내 허락 없이 글을 올릴 수 있나요?</h3>
+<p>처음 설정에서는 올리기 전에 승인 창이 떠요. <strong>승인 없이 바로 발행</strong>으로 직접 바꾼 경우에만 묻지 않고 올려요. <a href="browser-login.html#publish">글 올리기</a></p>
+    </section>
+    <section aria-labelledby="routine">
+      <h2 id="routine">자동 실행</h2>
+<h3>컴퓨터를 꺼도 루틴이 돌아가나요?</h3>
+<p>아니요. 컴퓨터와 TIMI가 켜져 있어야 해요. 창만 닫아 두려면 <a href="install.html#tray">트레이에 숨기기</a>를 켜세요.</p>
+<h3>꺼져 있던 동안 놓친 루틴은요?</h3>
+<p>그 시각에 켜져 있었는지 확인하고, 필요하면 대시보드 루틴 카드의 <span class="ui">[실행]</span>을 눌러 직접 돌리세요.</p>
+<h3>자동 운영을 켜야 루틴이 돌아가나요?</h3>
+<p>아니요. 루틴은 자동 운영과 상관없이 실행돼요. <strong>자동 운영</strong>은 루틴이 사람 승인을 건너뛰게 할 때만 켜는 스위치예요.</p>
+    </section>
+    <section aria-labelledby="phone">
+      <h2 id="phone">휴대폰</h2>
+<h3>휴대폰에서 TIMI를 쓸 수 있나요?</h3>
+<p>지금은 <a href="phone-notify.html">텔레그램 알림</a>만 받을 수 있어요. 실행과 승인은 컴퓨터에서 해요.</p>
+<h3>카카오톡이나 문자로 알림을 받을 수 있나요?</h3>
+<p>지금은 텔레그램만 돼요.</p>
+<h3>봇에게 말을 걸면 답하나요?</h3>
+<p>아니요. 연결 번호를 받는 일 말고는 봇에게 보낸 글을 처리하지 않아요.</p>
+    </section>
+    <section aria-labelledby="privacy">
+      <h2 id="privacy">개인정보</h2>
+<h3>내 글은 어디로 가나요?</h3>
+<p>팀에 넣은 글은 그 단계가 쓰는 AI 회사로 전달돼요. 결과와 파일, 금고는 내 컴퓨터에 저장돼요. 고객 정보가 든 글은 이름과 연락처를 지우고 넣는 편이 안전해요.</p>
+<h3>비밀번호도 AI에게 가나요?</h3>
+<p><a href="vault.html">금고</a>에 저장한 값은 AI에게 보내지 않아요. 업무 지시나 시작 칸에 직접 적은 값은 AI에게 전달되니 적지 마세요.</p>
+<h3>팀 파일을 남에게 줘도 되나요?</h3>
+<p>업무 지시와 설정이 그대로 들어 있어요. 개인정보를 적어 두지 않았는지 읽어 보고 주세요.</p>
+    </section>
+    <section aria-labelledby="team">
+      <h2 id="team">팀 고치기</h2>
+<h3>저장 버튼이 안 보여요</h3>
+<p>고치는 즉시 저장돼서 버튼이 없어요.</p>
+<h3>예시 팀을 고치면 원래대로 못 돌리나요?</h3>
+<p><a href="edit-team.html#versions">이전 버전</a>으로 돌릴 수 있지만 모든 순간이 남지는 않아요. 먼저 <a href="edit-team.html#manage">복제</a>하고 사본을 고치세요.</p>
+<h3>컴퓨터를 바꾸면 팀을 옮길 수 있나요?</h3>
+<p>팀마다 <span class="ui">[내보내기]</span>로 파일을 만들고 새 컴퓨터에서 <span class="ui">[가져오기]</span>를 해요. 금고는 <a href="vault.html#backup">백업 파일</a>로 따로 옮겨요. 사이트 로그인과 AI 로그인은 새 컴퓨터에서 다시 해야 해요.</p>
+    </section>
+    <nav class="pager" aria-label="이전 글과 다음 글">
+      <a href="troubleshooting.html" rel="prev"><span>이전</span>문제 해결</a>
+      <span></span>
+    </nav>
+      <p class="back"><a href="../">TIMI 홈으로</a></p>
+    </main>
+  </div>
+</body>
+</html>

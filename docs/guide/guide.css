@@ -75,3 +75,20 @@
   .guide main .tasks { columns: 1; }
   .features div { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* 따라 하기: 단계마다 보이는 것·안 보이면, 복사 상자, 결과 글 */
+.guide main .steps { padding-left: 26px; }
+.guide main .steps > li { margin-bottom: 20px; padding-left: 4px; }
+.guide main .steps > li::marker { font-weight: 700; color: var(--accent-primary); }
+.guide main .steps > li > p { margin: 0 0 4px; }
+.guide main .steps .see, .guide main .steps .miss { font-size: 15px; color: var(--text-secondary); }
+.guide main .steps .see b, .guide main .steps .miss b { margin-right: 6px; font-size: 13px; color: var(--text-primary); }
+.guide main .steps figure { margin: 14px 0 20px; }
+.guide h3 { font-size: 17px; line-height: 1.5; margin: 30px 0 10px; }
+.guide main pre { margin: 12px 0; padding: 14px 16px; border-radius: var(--radius); background: var(--bg-subtle); font: inherit; font-size: 15px; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; }
+.copybox { margin: 12px 0; border: 1px solid var(--border-strong); border-radius: var(--radius); background: var(--bg-surface); padding: 14px 16px; }
+.guide main .copybox pre { margin: 0 0 12px; padding: 0; border: 0; background: none; }
+.copybox .copy { min-height: 40px; padding: 0 16px; font-size: 14px; }
+.guide .result { margin: 12px 0; border: 1px solid var(--border-subtle); border-radius: var(--radius); background: var(--bg-surface); padding: 0 16px; }
+.guide .result summary { cursor: pointer; font-weight: 600; padding: 12px 0; }
+.guide main .result pre { max-height: 420px; overflow-y: auto; margin: 0 0 16px; font-size: 14px; }

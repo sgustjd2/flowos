@@ -36,50 +36,182 @@
         <p class="search-count" role="status"></p>
         <ul class="search-results"></ul>
       </form>
-      <details class="toc-mobile"><summary>전체 목차</summary><nav aria-label="설명서 목차"><ul><li><a href="index.html">설명서 첫 화면</a></li><li><a href="install.html">설치와 업데이트</a></li><li><a href="ai-connect.html" aria-current="page">AI 연결</a></li><li><a href="screens.html">화면 구성</a></li><li><a href="create-team.html">팀 만들기</a></li><li><a href="edit-team.html">팀 수정</a></li><li><a href="run.html">실행과 결과</a></li><li><a href="routine.html">루틴과 자동 운영</a></li><li><a href="browser-login.html">사이트 로그인·브라우저</a></li><li><a href="vault.html">금고와 개인정보</a></li><li><a href="troubleshooting.html">문제 해결</a></li></ul></nav></details>
-      <nav class="toc-wide" aria-label="설명서 목차"><ul><li><a href="index.html">설명서 첫 화면</a></li><li><a href="install.html">설치와 업데이트</a></li><li><a href="ai-connect.html" aria-current="page">AI 연결</a></li><li><a href="screens.html">화면 구성</a></li><li><a href="create-team.html">팀 만들기</a></li><li><a href="edit-team.html">팀 수정</a></li><li><a href="run.html">실행과 결과</a></li><li><a href="routine.html">루틴과 자동 운영</a></li><li><a href="browser-login.html">사이트 로그인·브라우저</a></li><li><a href="vault.html">금고와 개인정보</a></li><li><a href="troubleshooting.html">문제 해결</a></li></ul><a class="site-link" href="../">TIMI 홈으로</a></nav>
+      <details class="toc-mobile"><summary>전체 목차</summary><nav aria-label="설명서 목차"><ul><li><a href="index.html">설명서 첫 화면</a></li><li><a href="install.html">설치와 첫 실행</a></li><li><a href="ai-connect.html" aria-current="page">AI 연결</a></li><li><a href="screens.html">화면 구성</a></li><li><a href="create-team.html">팀 만들기</a></li><li><a href="edit-team.html">팀 수정</a></li><li><a href="run.html">실행과 결과</a></li><li><a href="examples.html">따라 하기 예제</a></li><li><a href="routine.html">루틴과 자동 운영</a></li><li><a href="browser-login.html">사이트 로그인·브라우저</a></li><li><a href="vault.html">금고와 개인정보</a></li><li><a href="phone-notify.html">휴대폰 알림</a></li><li><a href="troubleshooting.html">문제 해결</a></li><li><a href="faq.html">자주 묻는 질문</a></li></ul></nav></details>
+      <nav class="toc-wide" aria-label="설명서 목차"><ul><li><a href="index.html">설명서 첫 화면</a></li><li><a href="install.html">설치와 첫 실행</a></li><li><a href="ai-connect.html" aria-current="page">AI 연결</a></li><li><a href="screens.html">화면 구성</a></li><li><a href="create-team.html">팀 만들기</a></li><li><a href="edit-team.html">팀 수정</a></li><li><a href="run.html">실행과 결과</a></li><li><a href="examples.html">따라 하기 예제</a></li><li><a href="routine.html">루틴과 자동 운영</a></li><li><a href="browser-login.html">사이트 로그인·브라우저</a></li><li><a href="vault.html">금고와 개인정보</a></li><li><a href="phone-notify.html">휴대폰 알림</a></li><li><a href="troubleshooting.html">문제 해결</a></li><li><a href="faq.html">자주 묻는 질문</a></li></ul><a class="site-link" href="../">TIMI 홈으로</a></nav>
     </aside>
 
     <main id="main" tabindex="-1">
       <h1>AI 연결과 사용량 확인</h1>
       <p class="lead">이미 구독 중인 AI를 연결하거나, 내 컴퓨터에서 돌리는 AI 모델을 연결해요.</p>
-    <nav class="in-page" aria-label="이 글의 차례"><p>이 글의 차례</p><ul><li><a href="#cards">구독 AI 앱 화면</a></li><li><a href="#login">설치하고 로그인하기</a></li><li><a href="#fallback">한도에 걸리면 다른 AI로 바꾸기</a></li><li><a href="#usage">구독 사용량 보기</a></li><li><a href="#local">내 컴퓨터의 AI 모델 연결하기</a></li><li><a href="#paid">외부 생성 AI 서비스(유료)</a></li></ul></nav>
+    <nav class="in-page" aria-label="이 글의 차례"><p>이 글의 차례</p><ul><li><a href="#cards">구독 AI 앱 화면</a></li><li><a href="#login">설치하고 로그인하기</a></li><li><a href="#install-log">설치가 안 될 때 기록 보기</a></li><li><a href="#fallback">한도에 걸리면 다른 AI로 바꾸기</a></li><li><a href="#usage">구독 사용량 보기</a></li><li><a href="#local">내 컴퓨터의 AI 모델 연결하기</a></li><li><a href="#paid">외부 생성 AI 서비스(유료)</a></li></ul></nav>
     <section aria-labelledby="cards">
       <h2 id="cards">구독 AI 앱 화면</h2>
-      <p>왼쪽 아래 <span class="ui">AI 연결 & 설정</span> → <span class="ui">구독 AI 앱</span>에 Claude Code, Codex, Gemini, Antigravity, Grok 카드가 있어요. 각 서비스의 계정이나 구독이 필요할 수 있고, 일부 도구는 Node.js를 먼저 설치해야 해요.</p>
-<figure><a href="../assets/guide/settings-cli-cards.png" target="_blank" rel="noopener"><img src="../assets/guide/settings-cli-cards.png" alt="구독 AI 앱 카드 목록. 카드마다 설치 상태와 원클릭 자동 설치, 연결 테스트, 인증 설정 버튼이 있다" width="1280" height="800" loading="lazy"></a><figcaption>예시 화면이에요. 내 컴퓨터에 설치된 것에 따라 다르게 보여요. <a href="../assets/guide/settings-cli-cards.png" target="_blank" rel="noopener">눌러서 크게 보기</a></figcaption></figure>
+<p>왼쪽 아래 <span class="ui">[AI 연결 &amp; 설정]</span>을 누르고 위쪽의 <span class="ui">[구독 AI 앱]</span> 탭을 누르면 Claude Code, Codex, Gemini, Antigravity, Grok 카드가 있어요. 하나만 연결해도 돼요. 각 서비스의 계정이나 구독이 필요할 수 있고, 일부 도구는 Node.js를 먼저 설치해야 해요.</p>
+<figure><a href="../assets/guide/s-cards.png" target="_blank" rel="noopener"><img src="../assets/guide/s-cards.png" alt="구독 AI 앱 카드. 전체 재스캔, 원클릭 자동 설치, 인증 설정, 연결 테스트 버튼에 번호가 있다" width="1280" height="800" loading="lazy"></a><figcaption>1 전체 재스캔, 2 원클릭 자동 설치, 3 인증 설정, 4 연결 테스트. 내 컴퓨터에 설치된 것에 따라 다르게 보여요 · <a href="../assets/guide/s-cards.png" target="_blank" rel="noopener">눌러서 크게 보기</a></figcaption></figure>
+<h3>카드에 보이는 상태</h3>
+<div class="table"><table><thead><tr><th scope="col">표시</th><th scope="col">뜻</th><th scope="col">할 일</th></tr></thead><tbody><tr><td>미설치</td><td>이 컴퓨터에 그 AI 앱이 없어요.</td><td><span class="ui">[원클릭 자동 설치]</span></td></tr><tr><td>설치됨 · 버전</td><td>설치는 됐지만 로그인하지 않았어요.</td><td><span class="ui">[인증 설정]</span></td></tr><tr><td>연결됨 · 버전</td><td>바로 쓸 수 있어요.</td><td>없음</td></tr><tr><td>버전 업데이트</td><td>그 AI 앱의 새 버전이 있어요.</td><td><span class="ui">[최신 업데이트]</span></td></tr><tr><td>인증 필요</td><td>이름 아래에 나와요. 로그인이나 이용 키가 필요해요.</td><td><span class="ui">[인증 설정]</span></td></tr></tbody></table></div>
+<p>카드 맨 아래에는 고를 수 있는 모델이 버전과 함께 나와요. <strong>Sonnet · 5.6</strong>이면 이름이 Sonnet이고 버전이 5.6이라는 뜻이에요. 목록은 연결한 AI와 시기에 따라 달라요.</p>
+<h3>버튼이 하는 일</h3>
+<div class="table"><table><thead><tr><th scope="col">버튼</th><th scope="col">누르면</th></tr></thead><tbody><tr><td><span class="ui">[전체 재스캔]</span></td><td>다섯 AI의 설치·로그인 상태와 사용량을 다시 확인해요.</td></tr><tr><td><span class="ui">[↻ 최신 모델 목록 가져오기]</span></td><td>고를 수 있는 모델 목록을 새로 받아요. "최신 구독 모델 목록을 불러왔습니다."가 나와요.</td></tr><tr><td><span class="ui">[원클릭 자동 설치]</span></td><td>그 AI 앱을 설치하고 진행 기록 창을 열어요.</td></tr><tr><td><span class="ui">[최신 업데이트]</span></td><td>새 버전이 있을 때만 보여요. 그 AI 앱을 새 버전으로 바꿔요.</td></tr><tr><td><span class="ui">[인증 설정]</span></td><td>로그인하거나 이용 키를 넣는 창을 열어요.</td></tr><tr><td><span class="ui">[연결 테스트]</span></td><td>실제로 답이 오는지 확인해요.</td></tr></tbody></table></div>
+<h3>최신 버전 안내가 나올 때</h3>
+<ul><li>"최신 버전을 확인하지 못했어요. 인터넷 연결을 확인하고 '전체 재스캔'을 눌러 주세요." 지금 쓰는 데는 문제가 없어요. 새 버전이 있는지만 모르는 상태예요.</li><li>"이 앱은 최신 버전을 자동으로 확인할 수 없어요. 공식 설치 프로그램을 다시 실행하면 최신으로 바뀌어요." 그 AI의 공식 설치 파일을 다시 받아 실행하면 돼요.</li></ul>
     </section>
     <section aria-labelledby="login">
       <h2 id="login">설치하고 로그인하기</h2>
-      <ol class="steps"><li>카드에 <span class="ui">미설치</span>라고 나오면 <span class="ui">원클릭 자동 설치</span>를 눌러요.</li><li><span class="ui">인증 설정</span>을 눌러요.</li><li><span class="ui">구독 로그인 (추천)</span>을 고르면 창 안에 터미널이 열려요. 브라우저가 열리면 로그인하고, 코드가 나오면 터미널을 누른 뒤 붙여 넣어요(Mac ⌘V, Windows Ctrl+V).</li><li>로그인이 끝나면 TIMI가 자동으로 확인해요. 잘 안 되면 <span class="ui">다시 시작</span>을 눌러요.</li><li>카드의 <span class="ui">연결 테스트</span>로 확인해요.</li></ol>
-<figure><a href="../assets/guide/auth-modal.png" target="_blank" rel="noopener"><img src="../assets/guide/auth-modal.png" alt="인증 설정 창. 구독 로그인과 이용 키 직접 입력 중에서 고른다" width="767" height="180" loading="lazy"></a><figcaption><a href="../assets/guide/auth-modal.png" target="_blank" rel="noopener">눌러서 크게 보기</a></figcaption></figure>
-<p><span class="ui">이용 키(API 키) 직접 입력</span>을 고르면 구독 대신 이용 키로 연결해요. 이용 키는 쓴 만큼 요금이 나갈 수 있어요. 키를 넣은 뒤 <span class="ui">연결 완료</span>를 눌러요.</p>
-<div class="note">Gemini는 앱 안 로그인을 지원하지 않아요. 컴퓨터의 터미널에서 <code>gemini</code>를 실행해 로그인하거나 이용 키를 넣어 주세요.</div>
-<p>카드에 새 버전 표시가 있으면 <span class="ui">최신 업데이트</span>를 눌러요. 위쪽의 <span class="ui">전체 재스캔</span>은 설치 상태를 다시 살피고, <span class="ui">↻ 최신 모델 목록 가져오기</span>는 고를 수 있는 모델 목록을 새로 가져와요.</p>
+<h3>1. AI 앱 설치하기</h3>
+<p>카드에 <strong>연결됨</strong>이나 <strong>설치됨</strong>이 보이면 이 부분은 건너뛰어요.</p>
+<ol class="steps"><li><p>왼쪽 메뉴 아래쪽의 <span class="ui">[AI 연결 &amp; 설정]</span>을 눌러요.</p>
+<p class="see"><b>보이는 것</b> 오른쪽 위쪽에 탭이 가로로 나와요. <span class="ui">[구독 AI 앱]</span>, <span class="ui">[로컬 서빙 모델]</span>, <span class="ui">[개인정보 금고]</span>, <span class="ui">[컴퓨터(머신)]</span>, <span class="ui">[도구·스킬·지식]</span> 순서예요.</p>
+<p class="miss"><b>안 보이면</b> 왼쪽 메뉴가 안 보이면 TIMI 창을 넓혀 보세요.</p></li>
+<li><p>위쪽 탭에서 <span class="ui">[구독 AI 앱]</span>을 눌러요.</p>
+<p class="see"><b>보이는 것</b> 맨 위에 <strong>TIMI 앱 · 구독 AI 업데이트</strong> 상자가 보여요.</p>
+<p class="miss"><b>안 보이면</b> 탭이 안 보이면 화면을 맨 위로 올려 보세요.</p></li>
+<li><p>연결할 AI의 카드에서 <span class="ui">[원클릭 자동 설치]</span>를 눌러요.</p>
+<p class="see"><b>보이는 것</b> <strong>AI 앱 설치·업데이트 진행 기록</strong> 창이 열리고 글이 한 줄씩 올라와요.</p>
+<p class="miss"><b>안 보이면</b> 카드가 안 보이면 화면을 아래로 내려 <strong>구독 AI 앱 자동 연결</strong>을 찾아요.</p></li>
+<li><p>글이 더 올라오지 않으면 창을 닫고 <span class="ui">[전체 재스캔]</span>을 눌러요.</p>
+<p class="see"><b>보이는 것</b> 카드의 <strong>미설치</strong>가 <strong>설치됨 · 버전</strong>으로 바뀌어요.</p>
+<p class="miss"><b>안 보이면</b> 그대로면 <a href="#install-log">설치 실패 기록 보기</a>를 보세요.</p></li></ol>
+<h3>2. 구독 계정으로 로그인하기</h3>
+<ol class="steps"><li><p>같은 카드의 <span class="ui">[인증 설정]</span>을 눌러요.</p>
+<p class="see"><b>보이는 것</b> <strong>Claude Code 인증 설정</strong>처럼 AI 이름이 적힌 창이 떠요.</p>
+<p class="miss"><b>안 보이면</b> 창이 안 뜨면 <span class="ui">[전체 재스캔]</span>을 누른 뒤 다시 눌러요.</p></li>
+<li><p>창 위쪽에서 <span class="ui">[구독 로그인 (추천)]</span>을 눌러요.</p>
+<p class="see"><b>보이는 것</b> 창 안에 글자가 나오는 터미널이 열리고, 곧 브라우저도 열려요.</p>
+<p class="miss"><b>안 보이면</b> 브라우저가 안 열리면 터미널 위의 <span class="ui">[브라우저가 안 열렸다면: 로그인 페이지 열기]</span>를 눌러요.</p>
+<figure><a href="../assets/guide/auth-modal.png" target="_blank" rel="noopener"><img src="../assets/guide/auth-modal.png" alt="Claude Code 인증 설정 창. 위쪽에 구독 로그인과 이용 키 직접 입력 버튼이 있다" width="767" height="180" loading="lazy"></a><figcaption>위쪽이 구독 로그인 (추천)이고, 이 아래에 터미널이 열려요 · <a href="../assets/guide/auth-modal.png" target="_blank" rel="noopener">눌러서 크게 보기</a></figcaption></figure></li>
+<li><p>브라우저에서 그 AI의 계정으로 로그인하고 허용해요.</p>
+<p class="see"><b>보이는 것</b> 로그인이 끝났다는 화면이나 긴 코드가 나와요. 이 화면은 AI 회사마다 달라요.</p>
+<p class="miss"><b>안 보이면</b> 다른 계정으로 열렸으면 브라우저에서 로그아웃한 뒤 다시 해요.</p></li>
+<li><p>코드가 나왔으면 복사하고, TIMI 창의 터미널을 한 번 누른 뒤 붙여 넣어요(Mac ⌘V, Windows Ctrl+V).</p>
+<p class="see"><b>보이는 것</b> 로그인이 끝나면 TIMI가 자동으로 확인해요.</p>
+<p class="miss"><b>안 보이면</b> 코드가 안 나왔으면 이 번호는 건너뛰어요. "로그인 창이 닫혔어요."가 나오면 <span class="ui">[다시 시작]</span>을 눌러요.</p></li>
+<li><p>창의 <span class="ui">[닫기]</span>를 눌러요.</p>
+<p class="see"><b>보이는 것</b> 카드에 <strong>연결됨 · 버전</strong>과 <strong>구독 로그인 완료</strong>가 보여요.</p>
+<p class="miss"><b>안 보이면</b> 바뀌지 않으면 <span class="ui">[전체 재스캔]</span>을 눌러요.</p></li>
+<li><p>카드의 <span class="ui">[연결 테스트]</span>를 눌러요.</p>
+<p class="see"><b>보이는 것</b> 버튼이 <span class="ui">[테스트 중...]</span>으로 바뀌었다가 결과가 나와요.</p>
+<p class="miss"><b>안 보이면</b> 실패하면 <span class="ui">[인증 설정]</span>부터 다시 해요.</p></li></ol>
+<div class="note">Gemini는 앱 안에서 로그인할 수 없어요. 컴퓨터의 터미널에서 <code>gemini</code>를 한 번 실행해 Google 계정으로 로그인하거나 이용 키를 넣어 주세요. Antigravity가 연결돼 있으면 Gemini 카드가 <strong>인증 필요</strong>가 아니라 "Antigravity에서 Gemini 모델을 쓰고 있어요"로 나와요. 이때는 따로 로그인하지 않아도 돼요.</div>
+<h3>구독 대신 이용 키로 연결하기</h3>
+<p>이용 키(API 키)는 쓴 만큼 요금이 나갈 수 있어요. 구독이 있으면 위의 방법을 쓰세요.</p>
+<ol class="steps"><li><p>카드의 <span class="ui">[인증 설정]</span>을 눌러요.</p>
+<p class="see"><b>보이는 것</b> 인증 설정 창이 떠요.</p>
+<p class="miss"><b>안 보이면</b> 창이 안 뜨면 <span class="ui">[전체 재스캔]</span>을 누른 뒤 다시 눌러요.</p></li>
+<li><p>창 위쪽에서 <span class="ui">[이용 키(API 키) 직접 입력]</span>을 눌러요.</p>
+<p class="see"><b>보이는 것</b> <strong>이용 키 입력</strong> 칸이 나와요.</p>
+<p class="miss"><b>안 보이면</b> 칸이 없으면 버튼이 흰색으로 눌려 있는지 봐요.</p></li>
+<li><p>칸에 이용 키를 붙여 넣고 <span class="ui">[연결 완료]</span>를 눌러요.</p>
+<p class="see"><b>보이는 것</b> "인증 정보를 저장했습니다."가 나오고 카드에 <strong>이용 키 암호화 저장됨</strong>이 보여요.</p>
+<p class="miss"><b>안 보이면</b> 금고가 잠겨 있으면 저장되지 않아요. <a href="vault.html#open">금고</a>를 먼저 열어요.</p>
+<figure><a href="../assets/guide/s-auth-key.png" target="_blank" rel="noopener"><img src="../assets/guide/s-auth-key.png" alt="인증 설정 창. 이용 키 직접 입력, 입력 칸, 연결 완료에 번호가 있다" width="1280" height="800" loading="lazy"></a><figcaption>1 이용 키(API 키) 직접 입력, 2 이용 키 칸, 3 연결 완료 · <a href="../assets/guide/s-auth-key.png" target="_blank" rel="noopener">눌러서 크게 보기</a></figcaption></figure></li></ol>
+<h3>잘 됐는지 확인하는 법</h3>
+<ul><li>카드에 <strong>연결됨</strong>이 보여요.</li><li><a href="examples.html#ex1">따라 하기 예제 1</a>을 실제로 돌려 결과가 나오면 확실해요.</li></ul>
+<h3>처음으로 되돌리는 법</h3>
+<p>앱에는 로그아웃 버튼이 없어요. 계정을 바꾸려면 <span class="ui">[인증 설정]</span>에서 다른 계정으로 다시 로그인해요.</p>
+    </section>
+    <section aria-labelledby="install-log">
+      <h2 id="install-log">설치가 안 될 때 기록 보기</h2>
+<p>설치나 업데이트가 실패하면 진행 기록 창에 이유가 남아요.</p>
+<ol class="steps"><li><p><strong>AI 앱 설치·업데이트 진행 기록</strong> 창을 맨 아래로 내려요.</p>
+<p class="see"><b>보이는 것</b> 실패한 이유와 <strong>자세한 기록: ~/.flow-os/logs/cli-jobs.jsonl</strong> 같은 위치가 나와요. Windows는 <strong>%USERPROFILE%</strong>로 시작해요.</p>
+<p class="miss"><b>안 보이면</b> 창을 닫았다면 <span class="ui">[원클릭 자동 설치]</span>를 한 번 더 눌러 다시 시도해요.</p></li>
+<li><p>"Node.js"나 "npm"을 찾을 수 없다는 말이 있으면 <a href="https://nodejs.org" target="_blank" rel="noopener">Node.js 공식 사이트</a>에서 설치 파일을 받아 설치해요.</p>
+<p class="see"><b>보이는 것</b> 설치가 끝나면 Node.js를 쓸 수 있어요.</p>
+<p class="miss"><b>안 보이면</b> 그런 말이 없으면 이 번호는 건너뛰어요.</p></li>
+<li><p>TIMI를 완전히 끈 뒤 다시 켜고 <span class="ui">[원클릭 자동 설치]</span>를 다시 눌러요.</p>
+<p class="see"><b>보이는 것</b> 기록이 새로 올라오고, 끝나면 <strong>설치됨</strong>으로 바뀌어요.</p>
+<p class="miss"><b>안 보이면</b> 또 실패하면 기록의 마지막 몇 줄을 복사해 <a href="troubleshooting.html#report">문제 알리기</a>로 알려 주세요.</p></li></ol>
+<p>이 기록은 내 컴퓨터에만 저장되고 비밀번호 같은 값은 가려요. 그래도 다른 사람에게 보내기 전에 한 번 읽어 보세요.</p>
     </section>
     <section aria-labelledby="fallback">
       <h2 id="fallback">한도에 걸리면 다른 AI로 바꾸기</h2>
-      <p>같은 화면에서 <span class="ui">한도에 걸리면 다른 AI로 바꾸기</span>와 대체 순서를 정할 수 있어요. 팀의 단계마다 따로 정할 수도 있어요(<a href="edit-team.html#agent">AI 직원 설정</a>).</p>
+<p>구독 AI를 두 개 이상 연결했을 때 쓸모가 있어요. 한 AI가 사용 한도에 걸리면 글 쓰는 단계를 다음 순서의 AI로 다시 실행해요. 처음에는 꺼져 있어요.</p>
+<ol class="steps"><li><p>왼쪽 메뉴 아래쪽의 <span class="ui">[AI 연결 &amp; 설정]</span>을 눌러요.</p>
+<p class="see"><b>보이는 것</b> 오른쪽 위쪽에 탭이 가로로 나와요. <span class="ui">[구독 AI 앱]</span>, <span class="ui">[로컬 서빙 모델]</span>, <span class="ui">[개인정보 금고]</span>, <span class="ui">[컴퓨터(머신)]</span>, <span class="ui">[도구·스킬·지식]</span> 순서예요.</p>
+<p class="miss"><b>안 보이면</b> 왼쪽 메뉴가 안 보이면 TIMI 창을 넓혀 보세요.</p></li>
+<li><p>위쪽 탭에서 <span class="ui">[구독 AI 앱]</span>을 눌러요.</p>
+<p class="see"><b>보이는 것</b> 맨 위에 <strong>TIMI 앱 · 구독 AI 업데이트</strong> 상자가 보여요.</p>
+<p class="miss"><b>안 보이면</b> 탭이 안 보이면 화면을 맨 위로 올려 보세요.</p></li>
+<li><p>화면을 내려 <strong>한도에 걸리면 다른 AI로 바꾸기</strong> 상자의 스위치를 눌러요.</p>
+<p class="see"><b>보이는 것</b> 처음 켤 때는 <strong>AI 회사별 데이터 전송 동의</strong> 창이 떠요.</p>
+<p class="miss"><b>안 보이면</b> 상자가 안 보이면 업데이트 상자 바로 아래를 찾아보세요.</p>
+<figure><a href="../assets/guide/s-fallback.png" target="_blank" rel="noopener"><img src="../assets/guide/s-fallback.png" alt="한도 대체 상자. 스위치와 순서를 바꾸는 버튼에 번호가 있다" width="1280" height="800" loading="lazy"></a><figcaption>1 켜고 끄는 스위치, 2 순서를 아래로, 3 목록에서 빼기 · <a href="../assets/guide/s-fallback.png" target="_blank" rel="noopener">눌러서 크게 보기</a></figcaption></figure></li>
+<li><p>창에 적힌 AI 회사에 단계의 글이 전송돼도 괜찮으면 <span class="ui">[동의하고 켜기]</span>를 눌러요.</p>
+<p class="see"><b>보이는 것</b> "동의를 저장하고 한도 대체를 켰어요."가 나와요.</p>
+<p class="miss"><b>안 보이면</b> 켜지 않으려면 <span class="ui">[나중에]</span>를 눌러요. 동의하지 않은 회사의 AI는 대체에 쓰지 않아요.</p>
+<figure><a href="../assets/guide/s-fallback-consent.png" target="_blank" rel="noopener"><img src="../assets/guide/s-fallback-consent.png" alt="AI 회사별 데이터 전송 동의 창" width="1280" height="800" loading="lazy"></a><figcaption>글이 전송될 수 있는 AI 회사를 알려 주는 창 · <a href="../assets/guide/s-fallback-consent.png" target="_blank" rel="noopener">눌러서 크게 보기</a></figcaption></figure></li>
+<li><p>순서를 바꾸려면 AI 이름 옆의 위·아래 화살표를 눌러요. 쓰지 않을 AI는 <span class="ui">[빼기]</span>를 눌러요.</p>
+<p class="see"><b>보이는 것</b> 목록의 위에 있는 AI부터 차례로 써요. 뺀 AI는 <span class="ui">[순서에 추가]</span>로 다시 넣을 수 있어요.</p>
+<p class="miss"><b>안 보이면</b> 화살표가 흐리면 이미 맨 위나 맨 아래예요.</p></li></ol>
+<ul><li>연결 오류는 다른 AI로 바꾸지 않아요. 같은 AI로 한 번 다시 해 보고 끝나요.</li><li>이 기능을 꺼도 AI를 <strong>자동 선택</strong>으로 둔 단계는 이 목록의 순서를 따라요.</li><li>팀의 단계마다 따로 정할 수도 있어요. <a href="edit-team.html#agent">AI 직원 설정</a>의 <strong>한도에 걸리면</strong>을 보세요.</li></ul>
+<p><strong>되돌리는 법</strong>: 스위치를 한 번 더 누르면 "한도 대체 설정을 껐어요."가 나오고 꺼져요.</p>
     </section>
     <section aria-labelledby="usage">
       <h2 id="usage">구독 사용량 보기</h2>
-      <ol class="steps"><li>왼쪽 아래 <strong>구독 사용량</strong> 상자를 눌러요.</li><li><strong>구독 모델별 사용량 · 한도</strong> 창에서 확인해요. 새로고침과 <span class="ui">연결 설정</span>이 있어요.</li></ol>
-<p>Claude 사용량은 <span class="ui">Claude 사용량 자동 확인</span>을 켜야 보여요. 처음에는 꺼져 있어요. Mac에서 켤 때는 키체인 창이 뜰 수 있어서 <span class="ui">사용량 확인 켜기</span>를 한 번 더 확인해요.</p>
+<ol class="steps"><li><p>왼쪽 아래 <strong>구독 사용량</strong> 글자를 눌러요.</p>
+<p class="see"><b>보이는 것</b> <strong>구독 모델별 사용량 · 한도</strong> 창이 작게 열려요.</p>
+<p class="miss"><b>안 보이면</b> 상자가 접혀 있어도 글자를 누르면 열려요.</p></li>
+<li><p>AI마다 쓴 비율과 남은 비율을 봐요. 숫자가 오래됐으면 창 오른쪽 위의 동그란 화살표를 눌러요.</p>
+<p class="see"><b>보이는 것</b> 위쪽의 <strong>기준</strong> 시각이 바뀌어요.</p>
+<p class="miss"><b>안 보이면</b> "사용량 정보를 불러오지 못했습니다."가 나오면 잠시 뒤 다시 눌러요.</p>
+<figure><a href="../assets/guide/s-usage.png" target="_blank" rel="noopener"><img src="../assets/guide/s-usage.png" alt="구독 모델별 사용량 한도 창. 새로고침과 연결 설정에 번호가 있다" width="1280" height="800" loading="lazy"></a><figcaption>1 새로고침, 2 연결 설정. 시험용 화면이라 사용량이 비어 있어요 · <a href="../assets/guide/s-usage.png" target="_blank" rel="noopener">눌러서 크게 보기</a></figcaption></figure></li></ol>
+<h3>Claude 사용량이 안 보일 때</h3>
+<p>Claude 사용량 확인은 처음에 꺼져 있어요. Mac에서는 켤 때 키체인 창이 뜰 수 있어서 한 번 더 물어봐요.</p>
+<ol class="steps"><li><p>왼쪽 메뉴 아래쪽의 <span class="ui">[AI 연결 &amp; 설정]</span>을 눌러요.</p>
+<p class="see"><b>보이는 것</b> 오른쪽 위쪽에 탭이 가로로 나와요. <span class="ui">[구독 AI 앱]</span>, <span class="ui">[로컬 서빙 모델]</span>, <span class="ui">[개인정보 금고]</span>, <span class="ui">[컴퓨터(머신)]</span>, <span class="ui">[도구·스킬·지식]</span> 순서예요.</p>
+<p class="miss"><b>안 보이면</b> 왼쪽 메뉴가 안 보이면 TIMI 창을 넓혀 보세요.</p></li>
+<li><p>위쪽 탭에서 <span class="ui">[구독 AI 앱]</span>을 눌러요.</p>
+<p class="see"><b>보이는 것</b> 맨 위에 <strong>TIMI 앱 · 구독 AI 업데이트</strong> 상자가 보여요.</p>
+<p class="miss"><b>안 보이면</b> 탭이 안 보이면 화면을 맨 위로 올려 보세요.</p></li>
+<li><p>화면을 내려 <strong>Claude 사용량 자동 확인</strong> 옆의 스위치를 눌러요.</p>
+<p class="see"><b>보이는 것</b> "Claude 사용량 확인을 켤까요?" 창이 떠요.</p>
+<p class="miss"><b>안 보이면</b> 안 보이면 <strong>구독 AI 앱 자동 연결</strong> 바로 위를 찾아보세요.</p></li>
+<li><p><span class="ui">[사용량 확인 켜기]</span>를 눌러요.</p>
+<p class="see"><b>보이는 것</b> 스위치가 파란색이 돼요. Mac의 키체인 창이 뜨면 <span class="ui">[항상 허용]</span>을 눌러요.</p>
+<p class="miss"><b>안 보이면</b> 그만두려면 <span class="ui">[취소]</span>를 눌러요.</p></li></ol>
 <p>Grok은 남은 한도 확인을 지원하지 않아요.</p>
+<p><strong>되돌리는 법</strong>: 같은 스위치를 한 번 더 누르면 꺼져요. 꺼 두면 키체인을 열지 않아요.</p>
     </section>
     <section aria-labelledby="local">
       <h2 id="local">내 컴퓨터의 AI 모델 연결하기</h2>
-      <p><span class="ui">AI 연결 & 설정</span> → <span class="ui">로컬 서빙 모델</span>에서 Ollama, LM Studio, vLLM을 켤 수 있어요. 처음에는 모두 사용 안 함이에요.</p>
-<ol class="steps"><li>쓰는 프로그램(예: Ollama)을 먼저 설치하고 켜 둬요.</li><li>TIMI에서 그 항목을 켜요.</li><li><span class="ui">연결 테스트</span>를 눌러 확인해요.</li><li>다른 주소의 서버를 쓰면 <span class="ui">+ 서버 주소 등록</span>으로 추가해요.</li></ol>
-<p>Ollama를 켜면 <strong>추천 모델 원클릭 받기</strong>가 보여요. <span class="ui">+ 모델 이름</span> 버튼을 누르면 그 모델을 내려받아요. 컴퓨터 메모리에 맞는 모델 안내표도 있어요.</p>
+<p>Ollama, LM Studio, vLLM처럼 내 컴퓨터에서 도는 AI를 쓰는 방법이에요. 구독 AI가 있으면 꼭 할 필요는 없어요. 처음에는 모두 <strong>사용 안 함</strong>이에요.</p>
+<ol class="steps"><li><p>쓰려는 프로그램(예: Ollama)을 먼저 설치하고 켜 둬요.</p>
+<p class="see"><b>보이는 것</b> 그 프로그램이 컴퓨터에서 실행되고 있어요.</p>
+<p class="miss"><b>안 보이면</b> 설치 방법은 그 프로그램의 공식 사이트를 따라 주세요.</p></li>
+<li><p>왼쪽 메뉴 아래쪽의 <span class="ui">[AI 연결 &amp; 설정]</span>을 눌러요.</p>
+<p class="see"><b>보이는 것</b> 오른쪽 위쪽에 탭이 가로로 나와요. <span class="ui">[구독 AI 앱]</span>, <span class="ui">[로컬 서빙 모델]</span>, <span class="ui">[개인정보 금고]</span>, <span class="ui">[컴퓨터(머신)]</span>, <span class="ui">[도구·스킬·지식]</span> 순서예요.</p>
+<p class="miss"><b>안 보이면</b> 왼쪽 메뉴가 안 보이면 TIMI 창을 넓혀 보세요.</p></li>
+<li><p>위쪽 탭에서 <span class="ui">[로컬 서빙 모델]</span>을 눌러요.</p>
+<p class="see"><b>보이는 것</b> 맨 위에 <strong>외부 생성 AI 서비스</strong> 상자가 보여요.</p>
+<p class="miss"><b>안 보이면</b> 탭이 안 보이면 화면을 맨 위로 올려 보세요.</p>
+<figure><a href="../assets/guide/s-local.png" target="_blank" rel="noopener"><img src="../assets/guide/s-local.png" alt="로컬 서빙 모델 탭에 번호가 있다" width="1280" height="800" loading="lazy"></a><figcaption>1 로컬 서빙 모델 탭 · <a href="../assets/guide/s-local.png" target="_blank" rel="noopener">눌러서 크게 보기</a></figcaption></figure></li>
+<li><p>화면을 내려 <strong>로컬 서빙 모델 연결</strong>에서 쓰는 프로그램의 스위치를 눌러요.</p>
+<p class="see"><b>보이는 것</b> "로컬 서버를 켰습니다."가 나와요.</p>
+<p class="miss"><b>안 보이면</b> 목록에 없으면 <span class="ui">[찾아보기]</span>를 눌러요.</p></li>
+<li><p>그 줄의 <span class="ui">[연결 테스트]</span>를 눌러요.</p>
+<p class="see"><b>보이는 것</b> <strong>실행 중 · 모델 3개</strong>처럼 쓸 수 있는 모델 수가 나와요.</p>
+<p class="miss"><b>안 보이면</b> <strong>연결 안 됨</strong>이면 그 프로그램이 켜져 있는지 확인하고 다시 눌러요.</p></li></ol>
+<ul><li>다른 주소의 서버를 쓰면 <span class="ui">[+ 서버 주소 등록]</span>을 누르고 이름과 주소를 적은 뒤 <span class="ui">[저장]</span>을 눌러요.</li><li>Ollama를 켜면 <strong>추천 모델 원클릭 받기</strong>가 보여요. 모델 이름 버튼을 누르면 그 모델을 내려받아요. 몇 GB가 넘을 수 있으니 남은 저장 공간을 먼저 확인하세요.</li><li>아래쪽에는 컴퓨터 메모리에 맞는 모델 안내표가 있어요.</li></ul>
+<p><strong>되돌리는 법</strong>: 스위치를 다시 누르면 "로컬 서버를 껐습니다."가 나와요. 내려받은 모델은 지워지지 않아요.</p>
     </section>
     <section aria-labelledby="paid">
       <h2 id="paid">외부 생성 AI 서비스(유료)</h2>
-      <p><span class="ui">로컬 서빙 모델</span> 위쪽의 <strong>외부 생성 AI 서비스</strong>에서 OpenAI, Google Gemini, ElevenLabs, Runway, fal.ai, Replicate의 이용 키를 <span class="ui">키 등록</span>할 수 있어요. 키는 금고에 저장돼요. 이 서비스들은 유료일 수 있으니 건수와 금액 상한을 정하고 <span class="ui">한도 저장</span>을 눌러 두세요.</p>
-<figure><a href="../assets/guide/settings-local.png" target="_blank" rel="noopener"><img src="../assets/guide/settings-local.png" alt="외부 생성 AI 서비스 목록. 서비스마다 키 등록과 건수·금액 상한 칸이 있다" width="1280" height="800" loading="lazy"></a><figcaption><a href="../assets/guide/settings-local.png" target="_blank" rel="noopener">눌러서 크게 보기</a></figcaption></figure>
+<p><span class="ui">[로컬 서빙 모델]</span> 탭 위쪽의 <strong>외부 생성 AI 서비스</strong>에서 OpenAI, Google Gemini, ElevenLabs, Runway, fal.ai, Replicate의 이용 키를 등록할 수 있어요. 이미지·영상·음악·음성을 만들 때 써요.</p>
+<div class="note">이 서비스들은 유료일 수 있어요. 구독 AI와 별개로 요금이 나가요. 이 설명서를 만들면서 이용 키를 넣어 실제로 써 보지는 않았어요.</div>
+<ol class="steps"><li><p>쓰려는 서비스 줄의 <span class="ui">[키 등록]</span>을 눌러요.</p>
+<p class="see"><b>보이는 것</b> 이용 키를 넣는 창이 떠요.</p>
+<p class="miss"><b>안 보이면</b> 서비스가 목록에 없으면 <span class="ui">[추천 서비스]</span>나 <span class="ui">[직접 추가]</span>를 눌러요.</p></li>
+<li><p>칸에 이용 키를 붙여 넣고 <span class="ui">[금고에 저장]</span>을 눌러요.</p>
+<p class="see"><b>보이는 것</b> 서비스 이름 아래의 <strong>키 없음</strong>이 <strong>키 등록됨</strong>으로 바뀌어요.</p>
+<p class="miss"><b>안 보이면</b> 저장되지 않으면 <a href="vault.html#open">금고</a>가 열려 있는지 봐요.</p></li>
+<li><p>같은 상자의 <strong>건수 상한</strong>과 <strong>금액 상한 ($)</strong>을 적고 <span class="ui">[한도 저장]</span>을 눌러요.</p>
+<p class="see"><b>보이는 것</b> 상한을 넘을 것 같으면 <strong>실행 전 확인</strong> 창에서 "이번 실행이 이번 달 이용 한도를 넘을 수 있어요."라고 알려 줘요.</p>
+<p class="miss"><b>안 보이면</b> 상한은 건수 30건, 금액 10달러까지만 적을 수 있어요.</p></li></ol>
+<p><strong>되돌리는 법</strong>: <span class="ui">[키 바꾸기]</span>를 누르고 창 왼쪽 아래의 <span class="ui">[키 지우기]</span>를 눌러요. 요금은 각 서비스에서 따로 확인하세요.</p>
     </section>
     <nav class="pager" aria-label="이전 글과 다음 글">
-      <a href="install.html" rel="prev"><span>이전</span>설치와 업데이트</a>
+      <a href="install.html" rel="prev"><span>이전</span>설치와 첫 실행</a>
       <a class="next" href="screens.html" rel="next"><span>다음</span>화면 구성</a>
     </nav>
       <p class="back"><a href="../">TIMI 홈으로</a></p>
