@@ -71,9 +71,12 @@
 <li><p>경고 창이 떴으면 창을 닫아요. 휴지통으로 옮기는 버튼은 누르지 않아요.</p>
 <p class="see"><b>보이는 것</b> 경고 창이 사라져요.</p>
 <p class="miss"><b>안 보이면</b> 휴지통으로 옮겼다면 2번부터 다시 해요.</p></li>
-<li><p>화면 왼쪽 위 Apple 메뉴를 누르고 <strong>시스템 설정</strong>을 눌러요.</p>
-<p class="see"><b>보이는 것</b> 설정 창이 열려요.</p>
+<li><p>화면 왼쪽 위의 Apple 메뉴를 눌러요.</p>
+<p class="see"><b>보이는 것</b> 메뉴가 아래로 펼쳐져요.</p>
 <p class="miss"><b>안 보이면</b> 메뉴가 안 보이면 마우스를 화면 맨 위로 올려요.</p></li>
+<li><p><strong>시스템 설정</strong>을 눌러요.</p>
+<p class="see"><b>보이는 것</b> 설정 창이 열려요.</p>
+<p class="miss"><b>안 보이면</b> 메뉴가 닫혔으면 Apple 메뉴부터 다시 눌러요.</p></li>
 <li><p>왼쪽 목록에서 <strong>개인정보 보호 및 보안</strong>을 눌러요.</p>
 <p class="see"><b>보이는 것</b> 오른쪽에 권한 목록이 나와요.</p>
 <p class="miss"><b>안 보이면</b> 목록이 길면 아래로 내려 보세요.</p></li>
@@ -87,10 +90,13 @@
 <ol class="steps"><li><p><strong>응용 프로그램</strong>의 <strong>유틸리티</strong> 폴더에서 <strong>터미널</strong>을 열어요.</p>
 <p class="see"><b>보이는 것</b> 글자를 적는 창이 열려요.</p>
 <p class="miss"><b>안 보이면</b> 못 찾겠으면 ⌘ + Space를 누르고 <strong>터미널</strong>을 검색해요.</p></li>
-<li><p>아래 글을 복사해 붙여 넣고 Return 키를 눌러요.</p>
-<p class="see"><b>보이는 것</b> 아무 말 없이 다음 줄로 넘어가면 된 거예요.</p>
-<p class="miss"><b>안 보이면</b> "No such file"이라고 나오면 TIMI가 <strong>응용 프로그램</strong> 폴더에 없는 거예요. 2번부터 다시 옮겨요.</p>
+<li><p>아래 글을 복사해 터미널에 붙여 넣어요.</p>
+<p class="see"><b>보이는 것</b> 붙여 넣은 글이 한 줄로 보여요.</p>
+<p class="miss"><b>안 보이면</b> 안 들어가면 터미널 창을 한 번 누르고 ⌘V를 눌러요.</p>
 <div class="copybox"><pre>xattr -cr /Applications/TIMI.app</pre><button type="button" class="btn btn-outline copy">복사</button></div></li>
+<li><p>Return 키를 눌러요.</p>
+<p class="see"><b>보이는 것</b> 아무 말 없이 다음 줄로 넘어가면 된 거예요.</p>
+<p class="miss"><b>안 보이면</b> "No such file"이라고 나오면 TIMI가 <strong>응용 프로그램</strong> 폴더에 없는 거예요. 위 순서대로 다시 옮겨요.</p></li>
 <li><p>TIMI를 다시 열어요.</p>
 <p class="see"><b>보이는 것</b> TIMI 화면이 열려요.</p>
 <p class="miss"><b>안 보이면</b> 그래도 안 되면 배포 페이지에서 파일을 새로 받아요.</p></li></ol>
@@ -108,9 +114,16 @@
 <li><p>새로 나온 <span class="ui">[실행]</span>을 눌러요.</p>
 <p class="see"><b>보이는 것</b> 설치 창이 열려요.</p>
 <p class="miss"><b>안 보이면</b> <span class="ui">[실행]</span>이 없으면 회사나 학교에서 막은 컴퓨터일 수 있어요. 관리자에게 물어보세요.</p></li>
-<li><p>설치 창의 안내에 따라 설치할 폴더를 고르고 끝까지 진행해요.</p>
+<li><p>설치 창에서 설치할 폴더를 골라요. 잘 모르면 그대로 둬요.</p>
+<p class="see"><b>보이는 것</b> 고른 폴더가 칸에 보여요.</p>
+<p class="miss"><b>참고</b> 바탕 화면이나 내려받기 폴더는 고르지 않는 편이 좋아요.</p></li>
+<li><p>설치 창의 안내에 따라 다음으로 넘어가는 버튼을 끝까지 눌러요.</p>
 <p class="see"><b>보이는 것</b> 설치가 끝나면 시작 메뉴에서 TIMI를 찾을 수 있어요.</p>
 <p class="miss"><b>안 보이면</b> 찾을 수 없으면 시작 메뉴에서 <strong>TIMI</strong>를 검색해요.</p></li></ol>
+<h3>잘 됐는지 확인하는 법</h3>
+<p>Mac과 Windows 모두 TIMI를 켰을 때 <a href="#first">대시보드</a>가 보이면 설치가 끝난 거예요.</p>
+<h3>처음으로 되돌리는 법</h3>
+<p>Mac은 TIMI를 완전히 끈 뒤 <strong>응용 프로그램</strong> 폴더에서 휴지통으로 옮겨요. Windows는 설정의 앱 목록에서 TIMI를 제거해요. 지우는 과정은 직접 확인하지 않았고, 팀과 금고 자료가 컴퓨터에 남을 수 있어요.</p>
     </section>
     <section aria-labelledby="first">
       <h2 id="first">처음 켜면 보이는 것</h2>
@@ -135,6 +148,7 @@
     <section aria-labelledby="update">
       <h2 id="update">업데이트하기</h2>
 <p><strong>새 버전 자동 내려받기 · 실행 시 설치</strong>가 처음부터 켜져 있어서 보통은 아무것도 누르지 않아도 돼요. 새 버전이 준비되면 화면 위쪽에 안내 버튼이 보여요. 직접 확인하려면 이렇게 해요.</p>
+<div class="note">버튼과 안내 문구는 앱에서 확인했지만, 실제로 새 버전을 받아 설치하는 과정은 해 보지 않았어요.</div>
 <ol class="steps"><li><p>왼쪽 메뉴 아래쪽의 <span class="ui">[AI 연결 &amp; 설정]</span>을 눌러요.</p>
 <p class="see"><b>보이는 것</b> 오른쪽 위쪽에 탭이 가로로 나와요. <span class="ui">[구독 AI 앱]</span>, <span class="ui">[로컬 서빙 모델]</span>, <span class="ui">[개인정보 금고]</span>, <span class="ui">[컴퓨터(머신)]</span>, <span class="ui">[도구·스킬·지식]</span> 순서예요.</p>
 <p class="miss"><b>안 보이면</b> 왼쪽 메뉴가 안 보이면 TIMI 창을 넓혀 보세요.</p></li>
@@ -172,6 +186,8 @@
 <p class="see"><b>보이는 것</b> 스위치가 파란색으로 바뀌어요. 누르는 즉시 저장돼요.</p>
 <p class="miss"><b>안 보이면</b> 스위치가 안 보이면 <strong>TIMI 앱 · 구독 AI 업데이트</strong> 상자를 찾아 화면을 위로 올려요.</p>
 <figure><a href="../assets/guide/s-update-all.png" target="_blank" rel="noopener"><img src="../assets/guide/s-update-all.png" alt="업데이트 상자의 스위치 세 개와 실행 결과 알림 칸에 번호가 있다" width="1280" height="800" loading="lazy"></a><figcaption>1 새 버전 자동 내려받기, 2 구독 AI 앱 자동 최신화, 3 창 닫을 때 트레이에 숨기기, 4 실행 결과 알림 · <a href="../assets/guide/s-update-all.png" target="_blank" rel="noopener">눌러서 크게 보기</a></figcaption></figure></li></ol>
+<p><strong>잘 됐는지 확인하는 법</strong>: 창을 닫아도 트레이(Mac은 화면 위 메뉴 막대)에 TIMI 아이콘이 남아 있어요.</p>
+<p><strong>되돌리는 법</strong>: 같은 스위치를 한 번 더 누르면 꺼져요.</p>
 <h3>트레이 메뉴</h3>
 <p>트레이의 TIMI 아이콘을 누르면 메뉴가 나와요. 데스크톱 앱에서만 보이는 메뉴라 그림은 싣지 않았어요.</p>
 <div class="table"><table><thead><tr><th scope="col">메뉴</th><th scope="col">누르면</th></tr></thead><tbody><tr><td>TIMI 열기</td><td>숨겨 둔 창을 다시 열어요.</td></tr><tr><td>트레이로 숨기기</td><td>창을 숨겨요. TIMI는 계속 켜져 있어요.</td></tr><tr><td>자동 운영</td><td>왼쪽 아래의 자동 운영 스위치와 같아요. <a href="routine.html#autopilot">루틴</a>을 읽고 켜세요.</td></tr><tr><td>팀 빠른 실행</td><td>팀을 골라 바로 실행해요.</td></tr><tr><td>업데이트 확인</td><td>새 버전이 있는지 확인해요.</td></tr><tr><td>TIMI 완전 종료</td><td>앱을 끝내요. 루틴도 휴대폰 알림도 멈춰요.</td></tr></tbody></table></div>
