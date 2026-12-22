@@ -13,6 +13,7 @@
 
 <h3 align="center">
   <a href="https://sgustjd2.github.io/flowos/"><ins>다운로드 페이지</ins></a> &nbsp;·&nbsp;
+  <a href="https://sgustjd2.github.io/flowos/guide/"><ins>사용 설명서</ins></a> &nbsp;·&nbsp;
   <a href="https://github.com/sgustjd2/flowos/releases"><ins>모든 버전</ins></a>
 </h3>
 
@@ -32,6 +33,8 @@
 
 - **Mac:** 앱을 `응용 프로그램`으로 옮겨 한 번 열고, `시스템 설정 → 개인정보 보호 및 보안`에서 `그래도 열기`를 누릅니다. "손상되었다"고 나오면 터미널에서 `xattr -cr /Applications/TIMI.app`을 실행합니다.
 - **Windows:** SmartScreen 창에서 `추가 정보 → 실행`을 누릅니다.
+
+설치부터 첫 팀 실행까지 누를 버튼을 하나씩 적은 [사용 설명서](https://sgustjd2.github.io/flowos/guide/)를 보며 따라 할 수 있습니다. ([설치하기](https://sgustjd2.github.io/flowos/guide/install.html) · [예제 따라 하기](https://sgustjd2.github.io/flowos/guide/examples.html) · [문제 해결](https://sgustjd2.github.io/flowos/guide/troubleshooting.html))
 
 ## 최근 변경
 
