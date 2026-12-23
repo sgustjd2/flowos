@@ -92,3 +92,15 @@
 .guide .result { margin: 12px 0; border: 1px solid var(--border-subtle); border-radius: var(--radius); background: var(--bg-surface); padding: 0 16px; }
 .guide .result summary { cursor: pointer; font-weight: 600; padding: 12px 0; }
 .guide main .result pre { max-height: 420px; overflow-y: auto; margin: 0 0 16px; font-size: 14px; }
+/* 편 > 장 > 절 차례 */
+.guide-side nav li.toc-part, .toc-mobile li.toc-part { margin: 14px 0 4px; padding: 0 10px; font-size: 12px; font-weight: 700; color: var(--text-secondary); }
+.guide-side details > summary, .toc-mobile details > summary { cursor: pointer; padding: 8px 10px; border-radius: 8px; font-size: 15px; color: var(--text-primary); }
+.guide-side details > summary:hover { background: var(--bg-subtle); }
+.guide-side details ul { margin: 0 0 6px 12px; border-left: 1px solid var(--border-subtle); padding-left: 6px; }
+.guide-side details a { font-size: 14px; }
+.guide main .crumb { margin: 0 0 8px; font-size: 13px; color: var(--text-secondary); }
+.guide main .chapter-list { list-style: none; margin: 24px 0 0; padding: 0; border-top: 1px solid var(--border-subtle); }
+.guide main .chapter-list li { margin: 0; border-bottom: 1px solid var(--border-subtle); }
+.guide main .chapter-list a { display: flex; gap: 12px; padding: 14px 4px; text-decoration: none; font-weight: 600; }
+.chapter-list span { min-width: 3em; font-variant-numeric: tabular-nums; color: var(--text-secondary); font-weight: 400; }
+.guide main .version { margin-top: 32px; font-size: 13px; color: var(--text-secondary); }
