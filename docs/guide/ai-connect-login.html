@@ -87,19 +87,24 @@
 <p class="miss"><b>안 보이면</b> 실패하면 <span class="ui">[로그인하기]</span>부터 다시 해요.</p></li></ol>
 <div class="note">Gemini는 앱 안에서 로그인할 수 없어요. 컴퓨터의 터미널에서 <code>gemini</code>를 한 번 실행해 Google 계정으로 로그인하거나 이용 키를 넣어 주세요. Antigravity가 연결돼 있으면 Gemini 카드가 <strong>인증 필요</strong>가 아니라 "Antigravity에서 Gemini 모델을 쓰고 있어요"로 나와요. 이때는 따로 로그인하지 않아도 돼요.</div>
 <h2>구독 대신 이용 키로 연결하기</h2>
-<p>이용 키(API 키)는 쓴 만큼 요금이 나갈 수 있어요. 구독이 있으면 위의 방법을 쓰세요.</p>
-<ol class="steps"><li><p>카드의 <span class="ui">[인증 설정]</span>을 눌러요.</p>
-<p class="see"><b>보이는 것</b> 인증 설정 창이 떠요.</p>
+<p>이용 키(API 키)는 쓴 만큼 요금이 나갈 수 있어요. 구독이 있으면 위의 방법을 쓰세요. 구독 없이 Grok처럼 이용 키로 쓰는 AI는 이 순서로 연결해요.</p>
+<div class="note">이용 키를 만들고 요금을 내는 일은 사람이 직접 해요. 해당 서비스의 공식 사이트에서 가입하고 결제 수단을 등록한 뒤 키를 만들어요. TIMI는 키를 대신 만들거나 결제하지 않아요. 요금은 서비스마다 다르니 그 서비스의 공식 요금 페이지에서 확인해요.</div>
+<ol class="steps"><li><p><a href="vault-open.html">금고</a>를 열어 둬요.</p>
+<p class="see"><b>보이는 것</b> 금고 화면에 항목을 넣을 수 있어요.</p>
+<p class="miss"><b>안 보이면</b> 금고가 없거나 잠겨 있으면 키를 저장할 수 없어요. 이용 키 창에 쉬운 말로 안내가 나와요.</p></li>
+<li><p>카드의 <span class="ui">[이용 키가 있어요]</span>를 눌러요.</p>
+<p class="see"><b>보이는 것</b> 이용 키를 붙여 넣는 창이 떠요. 로그인 도우미 창에서도 같은 이름의 링크가 있어요.</p>
 <p class="miss"><b>안 보이면</b> 창이 안 뜨면 <span class="ui">[전체 재스캔]</span>을 누른 뒤 다시 눌러요.</p></li>
-<li><p>창 위쪽에서 <span class="ui">[이용 키(API 키) 직접 입력]</span>을 눌러요.</p>
-<p class="see"><b>보이는 것</b> <strong>이용 키 입력</strong> 칸이 나와요.</p>
-<p class="miss"><b>안 보이면</b> 칸이 없으면 버튼이 흰색으로 눌려 있는지 봐요.</p></li>
-<li><p>칸에 이용 키를 붙여 넣어요.</p>
-<p class="see"><b>보이는 것</b> 글자가 점으로 보여요.</p>
-<p class="miss"><b>안 보이면</b> 칸이 비어 있으면 키를 다시 복사해요.</p></li>
-<li><p>창 오른쪽 아래의 <span class="ui">[연결 완료]</span>를 눌러요.</p>
-<p class="see"><b>보이는 것</b> "인증 정보를 저장했습니다."가 나오고 카드에 <strong>이용 키 암호화 저장됨</strong>이 보여요.</p>
-<p class="miss"><b>참고</b> 금고가 잠겨 있으면 저장되지 않아요. <a href="vault-open.html">금고</a>를 먼저 열어요.</p>
+<li><p><strong>이용 키 입력</strong> 칸에 키를 붙여 넣고 <span class="ui">[저장하고 연결 확인]</span>을 눌러요.</p>
+<p class="see"><b>보이는 것</b> 글자가 점으로 보이고, 저장되면 바로 연결이 확인돼요. 키는 금고에만 저장돼요. 연결을 확인할 때도 요금이 조금 나가요.</p>
+<p class="miss"><b>안 보이면</b> 연결되지 않았다고 나오면 키를 다시 복사해 <span class="ui">[다른 키로 바꾸기]</span>를 눌러요.</p></li>
+<li><p>자동 직원도 이 키를 쓰게 하려면 <strong>이 이용 키를 자동 직원(AI를 따로 고르지 않은 직원)도 쓰기</strong>를 켜요.</p>
+<p class="see"><b>보이는 것</b> 켜는 순간부터 구독 AI와 내 PC 모델이 하나도 없을 때 <strong>자동 선택</strong>이 이 키를 써서 쓴 만큼 요금이 나가요. 구독이 있는데 자동 선택 순서에서 빠져 있으면 키를 쓰지 않고 멈춰요. 팀 초안 만들기와 AI 리뷰에도 쓰일 수 있어요. 기본은 꺼져 있고, 한도가 찼을 때 대신 쓰는 용도로는 쓰지 않아요. 키를 지우거나 바꾸면 저절로 꺼져요.</p>
+<p class="miss"><b>참고</b> 이미 구독으로 로그인된 AI에 키를 저장하면, 그 AI를 직접 고른 직원은 구독 대신 키로 일해서 바로 요금이 나가요. 저장하기 전에 확인 표시를 눌러야 해요.</p>
+<p class="miss"><b>참고</b> 실행 전 점검에 "요금이 드는 이용 키를 써요"가 나오면 이 키로 도는 작업이라는 뜻이에요.</p></li>
+<li><p>그만 쓰려면 <span class="ui">[이용 키 지우기]</span>를 눌러요.</p>
+<p class="see"><b>보이는 것</b> 이용 키가 지워지고 자동 직원 사용도 함께 꺼져요.</p>
+<p class="miss"><b>안 보이면</b> 안 지워지면 <span class="ui">[다시 확인]</span>을 누르고 다시 해요.</p>
 <figure><a href="../assets/guide/s-auth-key.png" target="_blank" rel="noopener"><img src="../assets/guide/s-auth-key.png" alt="인증 설정 창. 이용 키 직접 입력, 입력 칸, 연결 완료에 번호가 있다" width="1280" height="800" loading="lazy"></a><figcaption>1 이용 키(API 키) 직접 입력, 2 이용 키 칸, 3 연결 완료 · <a href="../assets/guide/s-auth-key.png" target="_blank" rel="noopener">눌러서 크게 보기</a></figcaption></figure></li></ol>
 <h2>잘 됐는지 확인하는 법</h2>
 <ul><li>카드에 <strong>연결됨</strong>이 보여요.</li><li><a href="examples-ex1.html">따라 하기 예제 1</a>을 실제로 돌려 결과가 나오면 확실해요.</li></ul>
@@ -109,7 +114,7 @@
       <a href="ai-connect-cards.html" rel="prev"><span>이전</span>3-1. 구독 AI 앱 화면</a>
       <a class="next" href="ai-connect-install-log.html" rel="next"><span>다음</span>3-3. 설치가 안 될 때 기록 보기</a>
     </nav>
-      <p class="version">TIMI 0.1.0-beta.41 기준 설명서예요.</p>
+      <p class="version">TIMI 0.1.0-beta.42 기준 설명서예요.</p>
       <p class="back"><a href="../">TIMI 홈으로</a></p>
     </main>
   </div>
