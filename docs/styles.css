@@ -172,6 +172,12 @@ figcaption { margin-top: 14px; color: var(--text-secondary); font-size: 0.875rem
 .section-lead { margin-top: 12px; color: var(--text-secondary); }
 section[id] { scroll-margin-top: 16px; }
 
+.demo { margin-top: 40px; }
+.demo > p { margin-top: 10px; color: var(--text-secondary); }
+.demo video { width: 100%; height: auto; margin-top: 20px; }
+.demo figcaption { margin-top: 20px; text-align: left; color: var(--text-secondary); font-size: 0.9375rem; }
+.demo ol { padding-left: 1.25em; display: grid; gap: 6px; }
+.demo figcaption p { margin-top: 12px; }
 .feature { display: grid; gap: 24px; margin-top: 48px; }
 .feature + .feature { margin-top: 72px; }
 .feature-text p { max-width: 28em; margin-top: 10px; color: var(--text-secondary); }
