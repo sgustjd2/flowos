@@ -39,9 +39,12 @@
 ## 최근 변경
 
 <!-- RECENT:START -->
-**0.1.0-beta.53**
+**0.1.0-beta.54**
 
-- 파일 미리보기의 글을 클릭한 뒤에도 Esc로 닫혀요.
+- 실행을 중단하거나 반려하면 AI 작업 창이 함께 닫혀요. 창의 X를 누르면 닫을지 물어요.
+- 나가기 확인이 있는 창이 열려 있어도 TIMI가 종료돼요.
+- 게시 중 AI가 사람을 부르면 그 이유를 승인 카드에 보여 줘요.
+- 글에 채우지 않은 자리(예: [지역명])가 남으면 올리기 전에 알려 줘요.
 <!-- RECENT:END -->
 
 전체 내용은 [CHANGELOG](CHANGELOG.md)와 [Releases](https://github.com/sgustjd2/flowos/releases)에서 볼 수 있습니다.
