@@ -39,9 +39,10 @@
 ## 최근 변경
 
 <!-- RECENT:START -->
-**0.1.0-beta.55**
+**0.1.0-beta.56**
 
-- 앱을 켠 직후 연결에 실패해도 자동으로 다시 시도해요. 오래 걸리면 [다시 시도]가 보여요.
+- Windows에서 로그인 터미널을 닫으면 앱이 멈출 수 있던 문제를 고쳤어요.
+- 앱 안의 엔진이 갑자기 꺼지면 자동으로 다시 켜요.
 <!-- RECENT:END -->
 
 전체 내용은 [CHANGELOG](CHANGELOG.md)와 [Releases](https://github.com/sgustjd2/flowos/releases)에서 볼 수 있습니다.
