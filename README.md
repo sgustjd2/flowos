@@ -39,10 +39,10 @@
 ## 최근 변경
 
 <!-- RECENT:START -->
-**0.1.0-beta.56**
+**0.1.0-beta.57**
 
-- Windows에서 로그인 터미널을 닫으면 앱이 멈출 수 있던 문제를 고쳤어요.
-- 앱 안의 엔진이 갑자기 꺼지면 자동으로 다시 켜요.
+- 단계를 추가해도 직접 놓은 노드 위치가 바뀌지 않아요. 전체 정렬은 [자동 정렬]을 누를 때만 해요.
+- 노드를 위쪽·왼쪽 여백까지 끌어 놓을 수 있어요.
 <!-- RECENT:END -->
 
 전체 내용은 [CHANGELOG](CHANGELOG.md)와 [Releases](https://github.com/sgustjd2/flowos/releases)에서 볼 수 있습니다.
