@@ -39,13 +39,9 @@
 ## 최근 변경
 
 <!-- RECENT:START -->
-**0.1.0-beta.61**
+**0.1.0-beta.62**
 
-- Antigravity의 웹 검색 설명을 구독 카드와 직원 설정에서 같은 뜻으로 맞췄어요(항상 켜져 있고 끌 수 없고, 찾은 글은 바깥 글로 다뤄요).
-- 아직 연결하지 않은 Codex 카드의 '이미지 만들기'도 다른 줄처럼 '연결하면 쓸 수 있어요'로 나와요.
-- Windows에서 'Claude 사용량 자동 확인' 설명이 macOS 키체인 이야기로 시작하던 것을 Windows에 맞게 고쳤어요.
-- Windows에서는 Claude 카드의 "설정에서 켤 수 있어요"와 사용량 확인 켜기 스위치를 숨겼어요(Windows는 로그인 파일에서 바로 읽어요). 잠긴 금고 안내도 Windows는 "Windows 로그인 계정으로 열려요"로 나와요.
-- Antigravity 직원의 웹 검색 칸이 비어 있는 채로 비활성이던 것을 켜진 모양으로 보여요.
+- 자동 선택을 '남은 사용량이 많은 AI부터' 고르도록 켤 수 있어요. 처음에는 꺼져 있어요.
 <!-- RECENT:END -->
 
 전체 내용은 [CHANGELOG](CHANGELOG.md)와 [Releases](https://github.com/sgustjd2/flowos/releases)에서 볼 수 있습니다.
